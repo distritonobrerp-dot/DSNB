@@ -1,0 +1,9 @@
+# Godot 4+ cache
+.godot/
+
+# Apktool temporary build cache & compiled APK binary (>80MB)
+SOURCE/TAZIXLMwyforfsED/distrito-city-modificado/build/
+SOURCE/wSSoKcJNhFYTVokT.apk
+
+# Linux server crash core dump (24MB)
+SOURCE/work_gm/core

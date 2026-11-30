@@ -1,0 +1,13 @@
+
+# Файл определения идентификаторов (ID)
+# Клиентские объекты RioRise
+
+objs
+
+# default model
+# 9000, Apple2, SAMPFruits, 100, 0   # Black City: � o do SA-MP (ID 19576)
+
+# skybox
+9001, rio_skybox, rio_skybox, 9999, 0
+
+end

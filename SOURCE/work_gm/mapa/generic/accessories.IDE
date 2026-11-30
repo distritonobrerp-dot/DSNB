@@ -1,0 +1,475 @@
+objs
+
+# accessories 1
+
+# deleted due to crash 13695, mrpkapmask, accessories, 100, 0
+
+# accessories 2
+
+# head
+13720, obj6_mask_1, acsar_tx, 18, 2097284
+13721, obj6_mask_2, acsar_tx, 18, 2097284
+13722, obj6_mask_3, acsar_tx, 18, 2097284
+13723, obj6_mask_4, acsar_tx, 18, 2097284
+13724, obj6_mask_5, acsar_tx, 18, 2097284
+13725, obj44_marshm_1, obj44, 24, 0
+13726, obj51_helm_horns, obj51, 20, 0
+13727, obj51_c3po, obj51, 20, 0
+13728, obj68_octopus, obj68, 20, 0
+13729, obj60_skullgold, obj60, 100, 0
+13730, obj50_mask_1, obj50, 16, 4
+13731, rabbitears1, accs_east23, 16, 0
+13734, obj51_hlm_chicken, obj51, 24, 0
+13735, obj52_head_panam_6, obj52_1, 25, 0
+# deleted as unnecessary 13736, obj52_head_panam_7, obj52_1, 25, 0
+13737, obj66_pandahead, obj66, 20, 0
+13738, obj66_monster, obj66, 15, 0
+13739, est23_spivyhead_1, accs_est23, 22, 4
+
+# body
+13740, obj68_bulletbelt, obj68, 20, 0
+13741, obj68_exoback, obj68, 20, 0
+
+# body_armor
+
+# back
+13749, obj51_angel_bp, obj51, 22, 0
+13750, est23_spivytail_1, accs_est23, 24, 4
+13751, est23_bag_1, accs_est23, 18, 0
+13752, obj52_narutobp, obj52_1, 15, 0
+13753, obj66_katanaback, obj66, 20, 0
+13754, obj66_bluerab, obj66, 20, 0
+13755, obj66_loofah, obj66, 20, 0
+13756, obj66_safe, obj66, 20, 0
+13757, obj66_squatter, obj66, 20, 0
+13758, obj66_feline, obj66, 20, 0
+13759, obj66_scribble, obj66, 20, 0
+13760, obj66_silencer, obj66, 20, 0
+13761, obj66_fastfood, obj66, 20, 0
+13762, obj66_shark, obj66, 20, 0
+13763, obj54_supreme_back, obj54, 20, 0
+13764, obj58_guitarrick, obj58, 100, 0
+
+# accessories 3
+
+# head
+13769, obj42_glasses_1, obj40_42, 6, 4
+
+# bandana_mask
+# 13771, Mask1, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18911)
+# 13772, Mask2, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18912)
+# 13773, Mask3, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18913)
+# 13774, Mask4, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18914)
+# 13775, Mask5, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18915)
+# 13776, Mask6, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18916)
+# 13777, Mask7, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18917)
+# 13778, Mask8, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18918)
+# 13779, Mask9, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18919)
+# 13780, Mask10, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18920)
+
+# glasses
+# 13786, GlassesType6, MatGlasses, 100, 2097156   # Black City: é o do SA-MP (ID 19011)
+# 13787, GlassesType7, MatGlasses, 100, 2097156   # Black City: é o do SA-MP (ID 19012)
+# 13788, GlassesType8, MatGlasses, 100, 2097156   # Black City: é o do SA-MP (ID 19013)
+# 13789, GlassesType9, MatGlasses, 100, 2097156   # Black City: é o do SA-MP (ID 19014)
+# 13790, GlassesType10, MatGlasses, 100, 2097156   # Black City: é o do SA-MP (ID 19015)
+# 13791, GlassesType11, MatGlasses, 100, 2097156   # Black City: é o do SA-MP (ID 19016)
+# 13797, GlassesType17, MatGlasses, 100, 2097156   # Black City: é o do SA-MP (ID 19022)
+# 13799, GlassesType19, MatGlasses, 100, 2097156   # Black City: é o do SA-MP (ID 19024)
+# 13802, GlassesType22, MatGlasses, 100, 2097156   # Black City: é o do SA-MP (ID 19027)
+# 13806, GlassesType26, MatGlasses, 100, 2097156   # Black City: é o do SA-MP (ID 19031)
+# 13807, GlassesType27, MatGlasses, 100, 2097156   # Black City: é o do SA-MP (ID 19032)
+# 13808, GlassesType28, MatGlasses, 100, 2097156   # Black City: é o do SA-MP (ID 19033)
+# 13810, GlassesType30, MatGlasses, 100, 2097156   # Black City: é o do SA-MP (ID 19035)
+
+# hats
+# 13814, CapKnit1, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18953)
+# 13815, CapKnit2, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18954)
+# 13816, HatMan1, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18967)
+# 13817, HatMan2, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18968)
+# 13818, HatMan3, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18969)
+# 13824, Hat1, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18926)
+# 13825, Hat2, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18927)
+# 13826, Hat3, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18928)
+# 13827, Hat4, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18929)
+# 13828, Hat5, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18930)
+# 13829, Hat6, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18931)
+# 13830, Hat7, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18932)
+# 13831, Hat8, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18933)
+# 13848, Bandana1, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18891)
+# 13849, Bandana2, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18892)
+# 13850, Bandana3, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18893)
+# 13851, Bandana4, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18894)
+# 13852, Bandana5, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18895)
+# 13853, Bandana6, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18896)
+# 13854, Bandana7, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18897)
+# 13855, Bandana8, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18898)
+# 13856, Bandana9, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18899)
+# 13857, Bandana10, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18900)
+# 13858, Bandana11, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18901)
+# 13859, Bandana12, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18902)
+# 13860, Bandana13, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18903)
+# 13861, Bandana14, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18904)
+# 13862, Bandana15, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18905)
+# 13863, Bandana16, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18906)
+# 13864, Bandana17, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18907)
+# 13865, Bandana18, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18908)
+# 13866, Bandana19, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18909)
+# 13867, Bandana20, MatClothes, 100, 2097152   # Black City: é o do SA-MP (ID 18910)
+
+# back
+
+# NewYear
+13793, newYear_Candy, accessories, 100, 0
+13794, newYear_chrisbells, accessories, 100, 0
+13795, newYear_EvilSanta, accessories, 100, 0
+13796, newYear_penguinbp, accessories, 100, 0
+13800, newYear_XmasBox, accessories, 100, 0
+
+# Accessories for Carnaval by 20.02.2025
+13879, E_acc_ChristHorn, accessories, 100, 0
+13880, E_acc_DragMask, accessories, 100, 0
+13881, E_acc_DragonW, accessories, 100, 0
+13882, E_acc_FairyW, accessories, 100, 0
+13883, E_Aks_BpOffRoad, accessories, 100, 0
+13884, E_Aks_CatEars, accessories, 100, 0
+13885, E_Aks_CherShlKR, accessories, 100, 0
+13886, E_Aks_CrownKR, accessories, 100, 0
+13887, E_Aks_DemWings, accessories, 100, 0
+13888, E_Aks_HareMask, accessories, 100, 0
+13889, E_Aks_HuntMask, accessories, 100, 0
+13890, E_Aks_Hyde, accessories, 100, 0
+13891, E_Aks_PinkQueen, accessories, 100, 0
+13892, E_Aks_PinkRacer, accessories, 100, 0
+13893, E_Aks_RabbitMask, accessories, 100, 0
+13894, SM_prop_Ghost, accessories, 100, 0
+
+# Accessories for Anniversary
+13895, SM_acc_bag_sunrise, accessories, 100, 0
+13896, SM_acc_pinkstyle, accessories, 100, 0
+13897, E_Aks_VedroKR, accessories, 100, 0
+13898, E_Aks_BoxShlemKR, accessories, 100, 0
+13899, E_Aks_Eagle, accessories, 100, 0
+13900, E_Aks_BlackCobra, accessories, 100, 0
+13901, E_Aks_BeachGlass, accessories, 100, 0
+13902, E_Aks_FishMCapKR, accessories, 100, 0
+13904, E_Aks_HuntHat, accessories, 100, 0
+13905, E_Aks_GoldSalad, accessories, 100, 0
+13906, E_Aks_GuitarKR, accessories, 100, 0
+13907, E_Aks_PaketKR, accessories, 100, 0
+13908, SM_acc_MixBlue, accessories, 100, 0
+13909, E_Aks_SummerBP, accessories, 100, 0
+13910, E_Aks_AquaBP, accessories, 100, 0
+13911, E_Aks_BoarKR, accessories, 100, 0
+13913, E_Aks_GolubKR, accessories, 100, 0
+13914, E_Aks_HelmPilotR, accessories, 100, 0
+13916, SM_acc_SubWay, accessories, 100, 0
+13917, E_Aks_OrangeSpace, accessories, 100, 0
+13918, E_acc_ScarfBChrs, accessories, 100, 0
+13919, SM_acc_LegacyBP, accessories, 100, 0
+13920, E_Aks_SonykBPKR, accessories, 100, 0
+13921, SM_acc_speedster, accessories, 100, 0
+13922, SM_bp_acc_DarkSword, accessories, 100, 0
+13925, E_Aks_PurpleEn, accessories, 100, 0
+13926, E_Aks_RedPower, accessories, 100, 0
+13927, E_Aks_ScovorodKR, accessories, 100, 0
+13928, E_Aks_Serp, accessories, 100, 0
+
+# Accessories Gen GPT4
+
+13967, BackPack_BlackWhite, accessories, 100, 0
+13968, BackPack_DevilToy, accessories, 100, 0
+13969, BackPack_IceCream, accessories, 100, 0
+13970, BackPack_OrangeLogo, accessories, 100, 0
+13971, BackPack_PixFuture, accessories, 100, 0
+13972, BackPack_Red, accessories, 100, 0
+13973, BackPack_Rocket, accessories, 100, 0
+13974, BackPack_SupNoodles, accessories, 100, 0
+13975, BackPack_TV, accessories, 100, 0
+13976, Head_Snail, accessories, 100, 0
+13977, Mask_Dali, accessories, 100, 0
+13978, Glasses_Professor, accessories, 100, 0
+
+#Halloween
+
+8415, H25accsAxe, accessories, 100, 0
+8416, H25accsHat01, accessories, 100, 0
+8417, stmpGoogles, accessories, 100, 0
+8418, Headband, accessories, 100, 0
+8419, Mask_Carnival, accessories, 100, 0
+8420, MaskSkull01, accessories, 100, 0
+8421, MaskSkull02, accessories, 100, 0
+8422, Mask_XX, accessories, 100, 0
+8423, MaskCalaca1, accessories, 100, 0
+8424, MaskCalaca2, accessories, 100, 0
+8426, MaskAngryClown1, accessories, 100, 0
+8425, MaskClown2, accessories, 100, 0
+8427, HatKotelok, accessories, 100, 0
+
+#NY2026
+
+9556, NY26_Beard_003, accessories, 100, 4
+9557, NY26_Beard_001, accessories, 100, 4
+9558, NY26_Beard_002, accessories, 100, 4
+9559, NY26_EarMask_002, accessories, 100, 4
+9560, NY26_Feather, accessories, 100, 4
+9561, NY26_hat_002, accessories, 100, 4
+9562, NY26_hat_001, accessories, 100, 4
+9563, NY26_paperCrwn003, accessories, 100, 4
+9564, NY26_stripe, accessories, 100, 4
+9565, NY26_glasses_02, accessories, 100, 4
+9566, NY26_glasses_01, accessories, 100, 4
+9568, NY26_glasses_04, accessories, 100, 4
+9569, NY26_glasses_05, accessories, 100, 4
+9570, NY26_EarMask_001, accessories, 100, 4
+9571, NY26_Bag_002, accessories, 100, 4
+9572, NY26_Bag_001, accessories, 100, 4
+9573, NY26_knit_hat, accessories, 100, 4
+9574, NY26_paperCrwn001, accessories, 100, 4
+9575, NY26_paperCrwn002, accessories, 100, 4
+
+#DefaultAcces
+
+3143, AngelWings2, accessories, 100, 4
+3148, MaskPunk, accessories, 100, 4
+3149, MaskPunkbear, accessories, 100, 4
+3150, MaskPunkrabbit, accessories, 100, 4
+3152, MaskPunkmouse, accessories, 100, 4
+3151, MaskPunkdragon, accessories, 100, 4
+3144, SkateboardFavela, accessories, 100, 4
+3145, SkateboardGraffiti, accessories, 100, 4
+3146, SkateboardBeach, accessories, 100, 4
+3147, SkateboardFreak, accessories, 100, 4
+3140, Boback, accessories, 100, 4
+3141, Nunchucksback, accessories, 100, 4
+3142, Saiback, accessories, 100, 4
+3137, Bulletbelt2, accessories, 100, 4
+3138, Skullsilver, accessories, 100, 4
+3139, Heartsnimbus, accessories, 100, 4
+# 3136, Rose, accessories, 100, 4   # Black City: é o do SA-MP (ID 290)
+3162, HatKoala, accessories, 100, 4
+3163, HatCapybara, accessories, 100, 4
+3164, HatKitty, accessories, 100, 4
+3165, HatFrog, accessories, 100, 4
+3166, HatPanda, accessories, 100, 4
+3167, HatPlatypus, accessories, 100, 4
+3168, HatLadybug, accessories, 100, 4
+3169, HatShark, accessories, 100, 4
+3176, SkaterBackpack, accessories, 100, 4
+3177, WoodenBat, accessories, 100, 4
+3178, CuteKitty, accessories, 100, 4
+3174, ScarletMacaw, accessories, 100, 4
+3179, CashBag, accessories, 100, 4
+3180, AbyssWings, accessories, 100, 4
+3181, PoliceCap, accessories, 100, 4
+3183, KatanasOnBack, accessories, 100, 4
+3184, RaceKingHelm, accessories, 100, 4
+3185, BattleHandbag, accessories, 100, 4
+3186, BalancianaBack, accessories, 100, 4
+3187, CamoBack, accessories, 100, 4
+3188, RioWhiteVest, accessories, 100, 4
+3189, BattleBack, accessories, 100, 4
+3190, GuitarraCaveira, accessories, 100, 4
+3172, GreatCrown, accessories, 100, 4
+3191, GoalGetterPack, accessories, 100, 4
+3192, StripedHat, accessories, 100, 4
+3196, BlackRaven, accessories, 100, 4
+3194, MarshmallowsBack, accessories, 100, 4
+3195, LifeJacket, accessories, 100, 4
+3193, WatermelonParasol, accessories, 100, 4
+3198, TamagotchiBack, accessories, 25, 4
+3182, PropellerCap, accessories, 25, 4
+3197, GoldPistol, accessories, 25, 4
+3199, VoidWings, accessories, 25, 4
+3200, StreetBandanaCap, accessories, 25, 4
+3201, MechaSpine, accessories, 25, 4
+3202, BioSyringe, accessories, 25, 4
+3203, UrbanUmbrella, accessories, 25, 4
+3204, StreetCompanion, accessories, 25, 4
+3205, ReaperRifle, accessories, 25, 4
+3206, ReaperHeadphones, accessories, 25, 4
+3207, TravelerBackpack, accessories, 25, 4
+3208, TheGreatestSword, accessories, 25, 4
+3209, BubbleTea, accessories, 25, 4
+3210, 3DGlasses, accessories, 25, 4
+3211, CyberVisor, accessories, 25, 4
+3212, CyberHeadphones, accessories, 25, 4
+3213, FanHand, accessories, 25, 4
+3215, UrbanBackpack, accessories, 25, 4
+3216, StreetSignBandana, accessories, 25, 4
+3217, PandaCompanion, accessories, 25, 4
+3214, DragonheartWings, accessories, 25, 4
+3223, obj66_loofah_v2, accessories, 25, 4
+3224, E_Aks_HelmPilotR_v2, accessories, 25, 4
+3220, RetroBoombox, accessories, 25, 4
+3219, EnergyCanister, accessories, 25, 4
+3218, IronMask, accessories, 25, 4
+3221, PopcornBox, accessories, 25, 4
+3222, FootballCup, accessories, 25, 4
+3227, NightDriftCap, accessories, 25, 4
+3228, WinnerHelmet, accessories, 25, 4
+3229, CryoEnergyBack, accessories, 25, 4
+3239, FairyMask, accessories, 25, 4
+3240, Falcon, accessories, 25, 4
+3241, SunsetBackpack, accessories, 25, 4
+3234, RioFizz, accessories, 25, 4
+3230, VoltBalaclava, accessories, 25, 4
+3231, VoltVest, accessories, 25, 4
+3232, StopSign, accessories, 25, 4
+3233, VelvetCap, accessories, 25, 4
+3237, PinkBatSet, accessories, 25, 4
+# 3238, PinkSaw, accessories, 25, 4   # Black City: modelo fora (.dff cortado ou ausente)
+3235, CovertPouch, accessories, 25, 4
+3236, CovertWrap, accessories, 25, 4
+3261, GoldRChain, accessories, 25, 4
+3225, SoundRioBack, accessories, 25, 4
+3226, LegendRioCap, accessories, 25, 4
+3262, LeopardBag, accessories, 25, 4
+
+
+
+
+
+#Carnival2026
+
+3157, GreenCarnFeathers, accessories, 100, 4
+3155, RedCarnFeathers, accessories, 100, 4
+3154, GreenCarnHat, accessories, 100, 4
+3153, RedCarnHat, accessories, 100, 4
+3161, GreenCarnShades, accessories, 100, 4
+3156, RedCarnShades, accessories, 100, 4
+
+
+
+
+
+# Black City: acessorios do Rio que faltavam (aplicar_patch_acessorios.py)
+14078, bluebandtex, accessories, 100, 4
+14079, donwing, accessories, 100, 4
+14080, E_acc_BlackSanta, accessories, 100, 4
+14081, E_acc_bpBuran, accessories, 100, 4
+14082, E_acc_ChristArt, accessories, 100, 4
+14083, E_acc_PepeMask, accessories, 100, 4
+14084, E_acc_PresentIns, accessories, 100, 4
+14085, E_acc_SadCat, accessories, 100, 4
+14086, E_Aks_Akul, accessories, 100, 4
+14087, E_Aks_BoxPerchKR, accessories, 100, 4
+14088, E_Aks_BpWerefolf, accessories, 100, 4
+14089, E_Aks_CombatBP, accessories, 100, 4
+14090, E_Aks_CosmicRacer, accessories, 100, 4
+14091, E_Aks_DamnVoron, accessories, 100, 4
+14092, E_Aks_Festermask, accessories, 100, 4
+14093, E_Aks_HuntAxe, accessories, 100, 4
+14094, E_Aks_HuntBelt, accessories, 100, 4
+14095, E_Aks_HuntPanama, accessories, 100, 4
+14096, E_Aks_KaskaKR, accessories, 100, 4
+14097, E_Aks_Mops, accessories, 100, 4
+14098, E_Aks_RogKR, accessories, 100, 4
+14099, E_Aks_SmileMask, accessories, 100, 4
+14100, E_Aks_Soldat, accessories, 100, 4
+14101, E_Aks_SwordKR, accessories, 100, 4
+14102, E_Aks_ToxSpider, accessories, 100, 4
+14103, E_Aks_TravBP, accessories, 100, 4
+14104, E_Aks_VampBat, accessories, 100, 4
+14105, E_Aks_VampMask, accessories, 100, 4
+14106, E_Aks_VedroMKR, accessories, 100, 4
+14107, E_Aks_VoodoDoll, accessories, 100, 4
+14108, E_AksBp7_ElfEar, accessories, 100, 4
+14109, E_AksBp7_NgCat, accessories, 100, 4
+14110, E_KvPr_SpringBp, accessories, 100, 4
+14111, est23_drone_1, accessories, 100, 4
+14112, mrparmcase, accessories, 100, 4
+14113, mrpbandoll, accessories, 100, 4
+14114, mrpbluepan, accessories, 100, 4
+14115, mrpbpck1, accessories, 100, 4
+14116, mrpcandy, accessories, 100, 4
+14117, mrpcolmask, accessories, 100, 4
+14118, mrpdastband, accessories, 100, 4
+14119, mrpdemcreate, accessories, 100, 4
+14120, mrpdemmsk, accessories, 100, 4
+14121, mrpdonrev, accessories, 100, 4
+14122, mrpfinchain, accessories, 100, 4
+14123, mrpfiremask, accessories, 100, 4
+14124, mrpgitcase, accessories, 100, 4
+14125, mrpglassteam, accessories, 100, 4
+14126, mrpglbl, accessories, 100, 4
+14127, mrpgrprada, accessories, 100, 4
+14128, mrpguscase, accessories, 100, 4
+14129, mrphelmmay, accessories, 100, 4
+14130, mrphotmask, accessories, 100, 4
+14131, mrpiconch, accessories, 100, 4
+14132, mrpjungshap, accessories, 100, 4
+14133, mrpmagshap, accessories, 100, 4
+14134, mrpmonmay, accessories, 100, 4
+14135, mrpnwcig, accessories, 100, 4
+14136, mrpnyadback, accessories, 100, 4
+14137, mrpnycase, accessories, 100, 4
+14138, mrpnygreenhead, accessories, 100, 4
+14139, mrpnyhead, accessories, 100, 4
+14140, mrpnymaghat, accessories, 100, 4
+14141, mrpnyredhead, accessories, 100, 4
+14142, mrpnysnmask, accessories, 100, 4
+14143, mrpnystaffja, accessories, 100, 4
+14144, mrpnysword, accessories, 100, 4
+14145, mrpnyxcandy, accessories, 100, 4
+14146, mrpparne, accessories, 100, 4
+14147, mrpportmane, accessories, 100, 4
+14148, mrpracbackpakc, accessories, 100, 4
+14149, mrprolex, accessories, 100, 4
+14150, mrpsaintl, accessories, 100, 4
+14151, mrpsaktenw1, accessories, 100, 4
+14152, mrpshap, accessories, 100, 4
+14153, mrpskelanim, accessories, 100, 4
+14154, mrpskullch, accessories, 100, 4
+14155, mrpsymkaple, accessories, 100, 4
+14156, mrptactmask, accessories, 100, 4
+14157, newYear_SantaHat, accessories, 100, 4
+14158, NY26_glasses_03, accessories, 100, 4
+14159, obj37_vest_1, accessories, 100, 4
+14160, obj42_backpack_1, accessories, 100, 4
+14161, obj42_vest_1, accessories, 100, 4
+14162, obj51_mask_shrek, accessories, 100, 4
+14163, obj51_pepe, accessories, 100, 4
+14164, obj51_wings_over, accessories, 100, 4
+14165, obj52_donutsnimbus, accessories, 100, 4
+14166, obj52_vestbojack, accessories, 100, 4
+14167, obj52_vesthorde, accessories, 100, 4
+14168, obj52_vestmk, accessories, 100, 4
+14169, obj52_vestsimp, accessories, 100, 4
+14170, obj52_vestuchiha, accessories, 100, 4
+14171, obj54_funvest7, accessories, 100, 4
+14172, obj54_wings_diam, accessories, 100, 4
+14173, SM_acc_DarkBall, accessories, 100, 4
+14174, SM_acc_energy, accessories, 100, 4
+14175, SM_acc_Katana, accessories, 100, 4
+14176, SM_acc_LeadGlasses, accessories, 100, 4
+14177, SM_acc_racing, accessories, 100, 4
+14178, SM_acc_Scroll, accessories, 100, 4
+14179, SM_acc_SuperVest, accessories, 100, 4
+14180, SM_acc_vest_skltn, accessories, 100, 4
+14181, SM_hln_acc_flask, accessories, 100, 4
+14182, SM_hln_acc_stuff, accessories, 100, 4
+14183, vk_aks_wolf_bag, accessories, 100, 4
+14184, VK_AksBp8_Grad, accessories, 100, 4
+14185, VK_AksBp8_Lawn, accessories, 100, 4
+# Black City: a JBL nossa (aplicar_patch_jbl.py)
+14186, bc_jbl, bc_jbl, 100, 0
+end
+
+anim
+
+# head_anim
+# 13765, est23_drone_1, accs_est23, anim_accs, 30, 0   # Black City: modelo fora (acessório animado, não é do mapa)
+# 13766, obj52_donutsnimbus, obj52_1, anim_accs, 25, 0   # Black City: modelo fora (acessório animado, não é do mapa)
+# 3139, Heartsnimbus, obj52_1, anim_accs, 25, 0   # Black City: repetido
+# 3172, GreatCrown, obj52_1, anim_accs, 25, 0   # Black City: repetido
+
+
+
+
+# back_anim
+# 13767, obj51_wings_over, obj51, anim_accs, 25, 0   # Black City: modelo fora (acessório animado, não é do mapa)
+# 13768, obj54_wings_diam, obj54, anim_accs, 30, 4   # Black City: modelo fora (acessório animado, não é do mapa)
+
+
+end

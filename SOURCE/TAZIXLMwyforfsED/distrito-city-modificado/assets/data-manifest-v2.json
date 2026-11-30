@@ -1,0 +1,29 @@
+{
+  "formato": 2,
+  "jogo": "DESTRITO Nobre",
+  "servidores": [
+    {
+      "id": 1,
+      "nome": "Distrito Nobre RP",
+      "host": "135.148.164.122",
+      "porta": 19909,
+      "data": "angra-classico"
+    }
+  ],
+  "datas": {
+    "angra-classico": {
+      "versao": "2.27",
+      "criptografia": "AES-256",
+      "arquivos": [
+        {
+          "nome": "angra-classico.zip",
+          "tamanho": 878309825,
+          "sha256": "06ec87e3786ac8cbfd64443c98f92e47c0807dc9962489bff1d0e22f23cd3d9a",
+          "tamanho_extraido": 2036345061,
+          "zip": true,
+          "url": "https://github.com/afroditevtin-maker/distrito-city-oficial/releases/download/v2.27.3-distrito-city/angra-classico-v2.27.3-distrito-city.zip"
+        }
+      ]
+    }
+  }
+}

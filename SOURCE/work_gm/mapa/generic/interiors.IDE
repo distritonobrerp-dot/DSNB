@@ -1,0 +1,760 @@
+objs
+
+# Церковь
+5029, int_cerkov, inty, 299, 0
+
+# 24/7
+5030, rio_int_247_01, rio_int, 299, 0
+5031, rio_int_247_02, rio_int, 299, 0
+5032, rio_int_247_03, rio_int, 299, 0
+5033, rio_int_247_04, rio_int, 299, 0
+5034, rio_int_247_alpha, rio_int, 299, 4
+5035, rio_int_247_teni, rio_int, 299, 4
+
+# rio hospital
+5036, rio_int_hosp_01, rio_int, 299, 2097152
+5037, rio_int_hosp_02, rio_int, 299, 2097152
+5038, rio_int_hosp_03, rio_int, 299, 2097152
+5039, rio_int_hosp_04, rio_int, 299, 2097152
+5040, rio_int_hosp_05, rio_int, 299, 2097152
+5041, rio_int_hosp_06, rio_int, 299, 2097152
+5042, rio_int_hosp_07, rio_int, 299, 2097152
+5043, rio_int_hosp_08, rio_int, 299, 2097152
+5044, rio_int_hosp_09, rio_int, 299, 2097152
+5045, rio_int_hosp_010, rio_int, 299, 2097152
+5046, rio_int_hosp_011, rio_int, 299, 2097152
+5047, rio_int_hosp_012, rio_int, 299, 2097152
+5048, rio_int_hosp_013, rio_int, 299, 2097152
+5049, rio_int_hosp_014, rio_int, 299, 2097152
+5050, rio_int_hosp_015, rio_int, 299, 2097152
+5051, rio_int_hosp_alpha, rio_int, 299, 2097156
+5052, rio_int_teni_01, rio_int, 299, 4
+5053, rio_int_teni_02, rio_int, 299, 4
+
+# barracks
+5054, rio_int_kazarma_01, rio_int, 299, 0
+5055, rio_int_kazarma_02, rio_int, 299, 0
+5056, rio_int_kazarma_03, rio_int, 299, 0
+5057, rio_int_kazarma_04, rio_int, 299, 0
+5058, rio_int_kazarma_05, rio_int, 299, 0
+5059, rio_int_kazarma_06, rio_int, 299, 0
+5060, rio_int_kazarma_alp, rio_int, 299, 4
+5061, rio_int_kazarma_t, rio_int, 299, 4
+
+# motorcycle dealership
+5062, rio_int_msalon_01, rio_int, 299, 0
+5063, rio_int_msalon_02, rio_int, 299, 0
+5064, rio_int_msalon_03, rio_int, 299, 0
+5065, rio_int_msalon_04, rio_int, 299, 0
+5066, rio_int_msalon_05, rio_int, 299, 0
+5067, rio_int_msalon_06, rio_int, 299, 0
+5068, rio_int_msalon_alp, rio_int, 299, 4
+5069, rio_int_msalon_ten, rio_int, 299, 4
+
+# tents
+5070, rio_int_palat_01, rio_int, 299, 0
+5071, rio_int_palat_02, rio_int, 299, 0
+5072, rio_int_palat_03, rio_int, 299, 0
+5073, rio_int_palat_04, rio_int, 299, 0
+5074, rio_int_palat_05, rio_int, 299, 0
+5075, rio_int_palat_06, rio_int, 299, 0
+5076, rio_int_palat_teni1, rio_int, 299, 4
+5077, rio_int_palat_teni2, rio_int, 299, 4
+
+# government
+5078, rio_int_pravo_01, rio_int, 299, 0
+5079, rio_int_pravo_02, rio_int, 299, 0
+5080, rio_int_pravo_03, rio_int, 299, 0
+5081, rio_int_pravo_04, rio_int, 299, 0
+5082, rio_int_pravo_05, rio_int, 299, 0
+5083, rio_int_pravo_06, rio_int, 299, 0
+5084, rio_int_pravo_07, rio_int, 299, 0
+5085, rio_int_pravo_08, rio_int, 299, 0
+5086, rio_int_pravo_09, rio_int, 299, 0
+5087, rio_int_pravo_010, rio_int, 299, 0
+5088, rio_int_pravo_011, rio_int, 299, 0
+5089, rio_int_pravo_alpha, rio_int, 299, 4
+5090, rio_int_pravo_teni1, rio_int, 299, 4
+5091, rio_int_pravo_teni2, rio_int, 299, 4
+
+# rio bank
+5092, rio_int_bank_01, rio_int, 299, 0
+5093, rio_int_bank_02, rio_int, 299, 0
+5094, rio_int_bank_03, rio_int, 299, 0
+5095, rio_int_bank_04, rio_int, 299, 0
+5096, rio_int_bank_alpha, rio_int, 299, 4
+
+# car dealership
+5097, rio_int_ank_01, rio_int, 299, 0
+5098, rio_int_ank_02, rio_int, 299, 0
+5099, rio_int_ank_03, rio_int, 299, 0
+5100, rio_int_ank_04, rio_int, 299, 0
+5101, rio_int_ank_alpha, rio_int, 299, 4
+
+# mines
+5102, r_int_cave_01, rio_int, 299, 0
+5103, r_int_cave_02, rio_int, 299, 0
+5104, r_int_cave_03, rio_int, 299, 0
+5105, r_int_cave_04, rio_int, 299, 0
+5106, r_int_cave_05, rio_int, 299, 0
+5107, r_int_cave_06, rio_int, 299, 0
+
+# prison
+5108, int_turma_01, gta3, 299, 0
+5109, int_turma_alpha, gta3, 299, 4
+5110, int_turma_02, gta3, 299, 0
+5111, int_turma_03, gta3, 299, 0
+5112, int_turma_04, gta3, 299, 0
+5113, int_turma_05, gta3, 299, 0
+5114, int_turma_06, gta3, 299, 0
+5115, int_turma_07, gta3, 299, 0
+5116, int_turma_08, gta3, 299, 0
+5117, int_turma_09, gta3, 299, 0
+5118, turma_door, gta3, 299, 0
+5119, int_turma_011, gta3, 299, 0
+5120, int_turma_012, gta3, 299, 0
+5121, int_turma_013, gta3, 299, 0
+5122, int_turma_014, gta3, 299, 0
+5123, turma_tualet, gta3, 299, 0
+5124, turma_rkvna, gta3, 299, 0
+5125, turma_bed, gta3, 299, 0
+5126, int_turma_010, gta3, 299, 0
+
+# elite house 1
+5127, int_eldom1_01, rio_int, 299, 0
+5128, int_eldom1_02, rio_int, 299, 0
+5129, int_eldom1_03, rio_int, 299, 0
+5130, int_eldom1_04, rio_int, 299, 0
+5131, int_eldom1_05, rio_int, 299, 0
+5132, int_eldom1_06, rio_int, 299, 0
+5133, int_eldom1_07, rio_int, 299, 0
+5134, int_eldom1_08, rio_int, 299, 0
+5135, int_eldom1_alp, rio_int, 299, 4
+5136, int_eldom1_alp2, rio_int, 299, 4
+5233, int_eldom1_te1, rio_int, 299, 4
+5234, int_eldom1_te2, rio_int, 299, 4
+
+# elite garage
+5137, garage_elit, rio_int, 299, 0
+
+# clothes shop
+5138, clothshp_01, rio_int, 299, 0
+5139, clothshp_02, rio_int, 299, 0
+5140, clothshp_03, rio_int, 299, 0
+5141, clothshp_04, rio_int, 299, 0
+5142, clothshp_alp, rio_int, 299, 4
+
+# car market
+5143, int_carmrkt_01, rio_int, 299, 0
+5144, int_carmrkt_02, rio_int, 299, 0
+5145, int_carmrkt_03, rio_int, 299, 0
+5146, int_carmrkt_04, rio_int, 299, 0
+5147, int_carmrkt_alp, rio_int, 299, 4
+
+# car table for car market
+5148, car_tablich, car_tablich, 299, 0
+
+
+# Мафия первая
+5150, int_maf1_01, int_maf1, 299, 0
+5151, int_maf1_02, int_maf1, 299, 0
+5152, int_maf1_03, int_maf1, 299, 0
+5153, int_maf1_04, int_maf1, 299, 0
+5154, int_maf1_05, int_maf1, 299, 0
+5155, int_maf1_06, int_maf1, 299, 0
+5156, int_maf1_07, int_maf1, 299, 0
+5157, int_maf1_08, int_maf1, 299, 0
+5158, int_maf1_09, int_maf1, 299, 0
+5159, int_maf1_10, int_maf1, 299, 0
+5160, int_maf1_11, int_maf1, 299, 0
+5161, int_maf1_12, int_maf1, 299, 0
+5162, int_maf1_13, int_maf1, 299, 0
+5163, int_maf1_alp, int_maf1, 299, 4
+
+# Мафия вторая
+5164, int_maf2_01, int_maf2, 299, 0
+5165, int_maf2_02, int_maf2, 299, 0
+5166, int_maf2_03, int_maf2, 299, 0
+5167, int_maf2_04, int_maf2, 299, 0
+5168, int_maf2_05, int_maf2, 299, 0
+5169, int_maf2_06, int_maf2, 299, 0
+5170, int_maf2_07, int_maf2, 299, 0
+5171, int_maf2_08, int_maf2, 299, 0
+5172, int_maf2_09, int_maf2, 299, 0
+5173, int_maf2_010, int_maf2, 299, 0
+5174, int_maf2_011, int_maf2, 299, 0
+5175, int_maf2_012, int_maf2, 299, 0
+5176, int_maf2_013, int_maf2, 299, 0
+5177, int_maf2_014, int_maf2, 299, 0
+5178, int_maf2_015, int_maf2, 299, 0
+5179, int_maf2_alp, int_maf2, 299, 4
+5180, int_maf2_alp2, int_maf2, 299, 4
+
+# Подземный гараж для элитных семей
+5181, int_elhgrg_1, int_elhgrg, 299, 0
+5182, int_elhgrg_2, int_elhgrg, 299, 0
+5183, int_elhgrg_teni, int_elhgrg, 299, 4
+
+# Аукцион
+5184, int_auk_01, int_auk, 299, 0
+5185, int_auk_02, int_auk, 299, 0
+5186, int_auk_03, int_auk, 299, 0
+5187, int_auk_04, int_auk, 299, 0
+5188, int_auk_alp, int_auk, 299, 4
+
+# Новая полиция
+5189, rio_police_1, rio_police_1, 299, 0
+5190, rio_police_alp, rio_police_1, 299, 4
+5191, rio_police_13, rio_police_1, 299, 0
+5192, rio_police_2, rio_police_1, 299, 0
+5193, rio_police_3, rio_police_1, 299, 0
+5194, rio_police_4, rio_police_1, 299, 0
+5195, rio_police_5, rio_police_1, 299, 0
+5196, rio_police_6, rio_police_1, 299, 0
+5197, rio_police_7, rio_police_1, 299, 0
+5198, rio_police_8, rio_police_1, 299, 0
+5199, rio_police_9, rio_police_1, 299, 0
+5200, rio_police_10, rio_police_1, 299, 0
+5201, rio_police_11, rio_police_1, 299, 0
+5202, rio_police_12, rio_police_1, 299, 0
+5203, rio_police_14, rio_police_1, 299, 0
+5204, rio_police_teni1, rio_police_1, 299, 4
+5205, rio_police_teni2, rio_police_1, 299, 4
+5206, plc_door1, rio_police_1, 299, 0
+5207, plc_door2, rio_police_1, 299, 0
+5208, rio_police_15, rio_police_1, 299, 0
+
+#Сейф
+5209, rio_ceif_01, rio_police_1, 299, 0
+
+#Магазин оружия
+5210, int_gunmar_1, int_gunmar, 299, 0
+5211, int_gunmar_4, int_gunmar, 299, 0
+5212, int_gunmar_3, int_gunmar, 299, 0
+5213, int_gunmar_2, int_gunmar, 299, 0
+5214, int_gunmar_5, int_gunmar, 299, 0
+5215, int_gunmar_teni1, int_gunmar, 299, 4
+5216, int_gunmar_teni2, int_gunmar, 299, 4
+5217, int_gunmar_alp1, int_gunmar, 299, 4
+5218, int_gunmar_alp2, int_gunmar, 299, 4
+
+#Низкий класс 1
+5219, int_nk1_3, int_nk1, 299, 0
+5220, int_nk1_alp, int_nk1, 299, 4
+5221, int_nk1_4, int_nk1, 299, 0
+5222, int_nk1_teni, int_nk1, 299, 4
+5223, int_nk1_2, int_nk1, 299, 0
+5224, int_nk1_5, int_nk1, 299, 0
+5225, int_nk1_1, int_nk1, 299, 0
+
+#Новая Автошкола
+5226, int_autosch_2, int_autosch, 299, 0
+5227, int_autosch_3, int_autosch, 299, 0
+5228, int_autosch_alp, int_autosch, 299, 4
+5229, int_autosch_5, int_autosch, 299, 0
+5230, int_autosch_4, int_autosch, 299, 0
+5231, int_autosch_teni, int_autosch, 299, 4
+5232, int_autosch_1, int_autosch, 299, 0
+
+#Закусочная
+5235, snackbar_alp, int_snack, 299, 4
+5236, snackbar_1, int_snack, 299, 0
+5237, snackbar_2, int_snack, 299, 0
+5238, snackbar_3, int_snack, 299, 0
+5239, snackbar_teni, int_snack, 299, 4
+5240, snackbar_4, int_snack, 299, 0
+
+#Элитный фон для авто
+5241, fon_auto_alp, fon_auto, 299, 4
+5242, fon_auto_2, fon_auto, 299, 0
+5243, fon_auto_3, fon_auto, 299, 0
+5244, fon_auto_4, fon_auto, 299, 0
+5245, fon_auto_teni, fon_auto, 299, 4
+5246, fon_stand, fon_auto, 299, 0
+5247, fon_auto_1, fon_auto, 299, 0
+
+#Элитный автосалон
+5248, autosal_1, autosal, 299, 0
+5249, autosal_10, autosal, 299, 0
+5250, autosal_alp, autosal, 299, 4
+5251, autosal_2, autosal, 299, 0
+5252, autosal_3, autosal, 299, 0
+5253, autosal_4, autosal, 299, 0
+5254, autosal_5, autosal, 299, 0
+5255, autosal_6, autosal, 299, 0
+5256, autosal_7, autosal, 299, 0
+5257, autosal_8, autosal, 299, 0
+5258, autosal_9, autosal, 299, 0
+5259, autosal_teni, autosal, 299, 4
+5260, autosal_teni2, autosal, 299, 4
+
+5261, hexagon_1, hex_sphere, 299, 0
+
+#Шестиугольник 
+5262, hex_alp, hex_sphere, 299, 4
+5263, hex_sphere_1, hex_sphere, 299, 0
+5264, hex_sphere_2, hex_sphere, 299, 0
+5265, hex_sphere_3, hex_sphere, 299, 0
+5266, hex_sphere_4, hex_sphere, 299, 0
+5267, hex_sphere_5, hex_sphere, 299, 0
+
+#СМИ
+5268, int_smi_1, smi, 299, 0
+5269, int_smi_2, smi, 299, 0
+5270, int_smi_3, smi, 299, 0
+5271, int_smi_4, smi, 299, 0
+5272, int_smi_5, smi, 299, 0
+5273, int_smi_6, smi, 299, 0
+5274, int_smi_7, smi, 299, 0
+5275, int_smi_8, smi, 299, 0
+5276, int_smi_9, smi, 299, 0
+5277, int_smi_10, smi, 299, 0
+5278, int_smi_11, smi, 299, 0
+5279, int_smi_12, smi, 299, 0
+5280, int_smi_13, smi, 299, 0
+5281, int_smi_14, smi, 299, 0
+5282, int_smi_15, smi, 299, 0
+5283, int_smi_16, smi, 299, 0
+5284, int_smi_17, smi, 299, 0
+5285, int_smi_18, smi, 299, 0
+5286, int_smi_alp1, smi, 299, 4
+5287, smi_door_1, smi, 299, 4
+5288, smi_door_2, smi, 299, 0
+5289, int_smi_teni1, smi, 299, 4
+5290, int_smi_teni2, smi, 299, 4
+5291, int_smi_teni3, smi, 299, 4
+
+#Подвал низкий класс
+5292, gua_pochva, podval, 299, 0
+5293, guarana_tr_1, podval, 299, 4
+5294, podval_low_1, podval, 299, 0
+5295, podval_low_2, podval, 299, 0
+5296, podval_low_3, podval, 299, 0
+5297, podval_low_4, podval, 299, 0
+5298, podval_low_5, podval, 299, 0
+5299, podval_low_teni, podval, 299, 4
+
+
+#Подвал средний класс
+5300, pdvl_medium_1, podval, 299, 0
+5301, pdvl_medium_2, podval, 299, 0
+5302, pdvl_medium_3, podval, 299, 0
+5303, pdvl_medium_4, podval, 299, 0
+5304, pdvl_medium_5, podval, 299, 0
+5305, pdvl_medium_6, podval, 299, 0
+5306, pdvl_medium_7, podval, 299, 0
+5307, pdvl_medium_8, podval, 299, 0
+5308, pdvl_medium_teni, podval, 299, 4
+
+#Подвал высокий класс
+5309, pdvl_high_1, podval, 299, 0
+5310, pdvl_high_2, podval, 299, 0
+5311, pdvl_high_3, podval, 299, 0
+5312, pdvl_high_4, podval, 299, 0
+5313, pdvl_high_5, podval, 299, 0
+5314, pdvl_high_6, podval, 299, 0
+5315, pdvl_high_7, podval, 299, 0
+5316, pdvl_high_8, podval, 299, 0
+5317, pdvl_high_teni, podval, 299, 4
+
+#Зона ожидания
+5318, int_wait_01, zona, 299, 0
+5319, int_wait_02, zona, 299, 0
+5320, int_wait_03, zona, 299, 0
+5321, int_wait_04, zona, 299, 0
+5322, int_wait_05, zona, 299, 0
+5323, int_wait_06, zona, 299, 0
+5324, int_wait_alp, zona, 299, 4
+5325, int_wait_teni, zona, 299, 4
+
+#Низкий класс фавелла 
+5326, int_favela_4, favela, 299, 0
+5327, int_favela_alp, favela, 299, 4
+5328, int_favela_2, favela, 299, 0
+5329, int_favela_3, favela, 299, 0
+5330, int_favela_teni, favela, 299, 4
+5331, int_favela_1, favela, 299, 0
+
+#Средний класс дома
+5332, srkl_dom_2, domklass, 299, 0
+5333, srkl_dom_alp, domklass, 299, 4
+5334, srkl_dom_3, domklass, 299, 0
+5335, srkl_dom_4, domklass, 299, 0
+5336, srkl_dom_teni, domklass, 299, 4
+5337, srkl_dom_1, domklass, 299, 0
+
+#Холодильник 
+5338, pol_fridge, domklass, 299, 0
+
+#Низкий класс дома
+5339, rio_nizkv_2, home1, 299, 0
+5340, rio_nizkv_alp, home1, 299, 4
+5341, rio_nizkv_3, home1, 299, 0
+5342, rio_nizkv_teni, home1, 299, 4
+5343, rio_nizkv_1, home1, 299, 0
+
+#Коммерческий автосалон
+5344, autocom_6, autocom, 299, 0
+5345, autocom_2, autocom, 299, 0
+5346, autocom_3, autocom, 299, 0
+5347, autocom_4, autocom, 299, 0
+5348, autocom_5, autocom, 299, 0
+5349, autocom_teni, autocom, 299, 4
+5350, autocom_1, autocom, 299, 0
+
+#Гуарана Растения
+5351, guarana_p1, autocom, 299, 2097156
+5352, guarana_p2, autocom, 299, 2097156
+5353, guarana_p3, autocom, 299, 2097156
+5354, guarana_p4, autocom, 299, 2097156
+5355, guarana_p5, autocom, 299, 2097156
+5356, guarana_p6, autocom, 299, 2097156
+5357, guarana_p7, autocom, 299, 2097156
+5358, guarana_dr1, autocom, 299, 2097156
+5359, guarana_dr2, autocom, 299, 2097156
+5360, guarana_dr3, autocom, 299, 2097156
+5361, guarana_dr4, autocom, 299, 2097156
+5362, guarana_p0, autocom, 299, 2097156
+5363, guarana_dr5, autocom, 299, 2097156
+5368, guarana_dr6, autocom, 299, 2097156
+5369, guarana_dr7, autocom, 299, 2097156
+
+#Зона выбора коммерческого авто
+5364, comrzone_2, commers, 299, 0
+5365, comrzone_teni, commers, 299, 4
+5366, comrzone_3, commers, 299, 0
+5367, comrzone_1, commers, 299, 0
+
+#Автосалон низкий класс
+5370, nizauto_alp, auto, 299, 4
+5371, nizauto_2, auto, 299, 0
+5372, nizauto_3, auto, 299, 0
+5373, nizauto_teni, auto, 299, 4
+5374, nizauto_1, auto, 299, 0
+
+#Зона выбора дешевых автомобилей
+5375, zonlowaut_1, auto, 299, 0
+5376, zonlowaut_2, auto, 299, 0
+5377, zonlowaut_alp, auto, 299, 4
+5378, zonlowaut_teni, auto, 299, 4
+
+#Дуэли
+5379, int_duel_2, duel, 299, 0
+5380, int_duel_alp, duel, 299, 0
+5381, int_duel_3, duel, 299, 0
+5382, int_duel_teni1, duel, 299, 4
+5383, int_duel_teni2, duel, 299, 4
+5384, int_duel_1, duel, 299, 0
+
+#Дуэли новая
+5385, pvp_zone_8, pvp, 299, 0
+5386, pvp_zone_6, pvp, 299, 0
+5387, pvp_zone_5, pvp, 299, 0
+5388, pvp_zone_4, pvp, 299, 0
+5389, pvp_zone_7, pvp, 299, 0
+5390, pvp_zone_3, pvp, 299, 0
+5391, pvp_zone_2, pvp, 299, 0
+5392, pvp_zone_1, pvp, 299, 0
+5393, pvp_zone_teni, pvp, 299, 4
+
+#Новый бар
+5394, bar_new_1, bar, 299, 0
+5395, bar_new_2, bar, 299, 0
+5396, bar_new_alp, bar, 299, 4
+5397, bar_new_3, bar, 299, 0
+5398, bar_new_4, bar, 299, 0
+5399, bar_new_5, bar, 299, 0
+5400, bar_new_6, bar, 299, 0
+5401, bar_new_7, bar, 299, 0
+5402, bar_new_8, bar, 299, 0
+5403, bar_new_teni, bar, 299, 4
+5404, bar_new_alp2, bar, 299, 4
+
+#Стайлинг НПС
+5405, int_styling_alp, stl, 299, 0
+5406, int_styling_4, stl, 299, 0
+5407, int_styling_2, stl, 299, 0
+5408, int_styling_3, stl, 299, 0
+5409, int_styling_teni, stl, 299, 4
+5410, int_styling_1, stl, 299, 0
+
+#Стайлинг сцена
+5411, gar_styling_alp, sty, 299, 0
+5412, gar_styling_3, sty, 299, 0
+5413, gar_styling_2, sty, 299, 0
+5414, gar_styling_teni, sty, 299, 4
+5415, gar_styling_1, sty, 299, 0
+
+#Казино
+5416, Casino_int_15, casino, 299, 0
+5417, Casino_int_24, casino, 299, 0
+5418, Casino_int_3, casino, 299, 0
+5419, Casino_int_23, casino, 299, 0
+5420, Casino_int_alp1, casino, 299, 4
+5421, Casino_int_22, casino, 299, 0
+5422, Casino_int_6, casino, 299, 0
+5423, Casino_int_7, casino, 299, 0
+5424, Casino_int_8, casino, 299, 0
+5425, Casino_int_9, casino, 299, 0
+5426, Casino_int_10, casino, 299, 0
+5427, Casino_int_11, casino, 299, 0
+5428, Casino_int_12, casino, 299, 0
+5429, Casino_int_13, casino, 299, 0
+5430, Casino_int_14, casino, 299, 0
+5431, Casino_int_21, casino, 299, 0
+5432, Casino_int_16, casino, 299, 0
+5433, Casino_int_17, casino, 299, 0
+5434, Casino_int_18, casino, 299, 0
+5435, Casino_int_19, casino, 299, 0
+5436, Casino_int_20, casino, 299, 0
+5437, Casino_int_teni3, casino, 299, 4
+5438, Casino_int_4, casino, 299, 0
+5439, Casino_int_25, casino, 299, 0
+5440, Casino_int_teni1, casino, 299, 4
+5441, Casino_int_teni2, casino, 299, 4
+5442, Casino_int_5, casino, 299, 0
+5443, Casino_int_1, casino, 299, 0
+5444, Casino_int_teni4, casino, 299, 4
+5445, Casino_int_teni5, casino, 299, 4
+5446, Casino_int_alp2, casino, 299, 4
+5447, Casino_int_2, casino, 299, 0
+
+#Заправочная станция
+5448, rio_zaprav_1, zaprav, 299, 0
+5449, rio_zaprav_2, zaprav, 299, 0
+5450, rio_zaprav_3, zaprav, 299, 0
+5451, rio_zaprav_4, zaprav, 299, 0
+5452, rio_zaprav_5, zaprav, 299, 0
+5453, rio_zaprav_6, zaprav, 299, 0
+5454, rio_zaprav_alp, zaprav, 299, 4
+5455, rio_zaprav_teni, zaprav, 299, 4
+
+#Кровавое кольцо
+5456, Kr_kol_alp1, kkak, 299, 4
+5457, Kr_kol_3, kkak, 299, 0
+5458, Kr_kol_2, kkak, 299, 0
+5459, Kr_kol_1, kkak, 299, 0
+
+#Тени для интерьеров 
+5460, int_carmrkt_teni, rio_int, 299, 4
+5461, rio_int_ank_teni, rio_int, 299, 4
+5462, int_auk_teni, int_auk, 299, 4
+5463, rio_int_bank_teni, rio_int, 299, 4
+5464, clothshp_teni, rio_int, 299, 4
+5465, int_maf1_teni1, int_maf1, 299, 4
+5466, int_maf1_teni2, int_maf1, 299, 4
+5467, int_maf1_teni3, int_maf1, 299, 4
+5468, int_maf1_teni4, int_maf1, 299, 4
+5469, int_maf2_teni1, int_maf2, 299, 4
+5470, int_maf2_teni2, int_maf2, 299, 4
+5471, int_maf2_teni3, int_maf2, 299, 4
+5472, int_maf2_teni4, int_maf2, 299, 4
+5473, int_turma_teni1, gta3, 299, 4
+5474, int_turma_teni2, gta3, 299, 4
+5475, int_turma_teni3, gta3, 299, 4
+5476, int_turma_teni4, gta3, 299, 4
+5477, r_int_cave_teni, rio_int, 299, 4
+
+#Проклятый дом
+5478, prok_dom_1, domik, 299, 0
+5479, prok_dom_2, domik, 299, 0
+5480, prok_dom_8, domik, 299, 0
+5481, prok_dom_alp, domik, 299, 4
+5482, prok_dom_3, domik, 299, 0
+5483, prok_dom_4, domik, 299, 0
+5484, prok_dom_5, domik, 299, 0
+5485, prok_dom_6, domik, 299, 0
+5486, prok_dom_7, domik, 299, 0
+5487, prok_dom_9, domik, 299, 0
+5488, prok_dom_10, domik, 299, 0
+5489, prok_dom_11, domik, 299, 0
+5490, prok_dom_12, domik, 299, 0
+5491, prok_dom_13, domik, 299, 0
+5492, prok_dom_14, domik, 299, 0
+5493, prok_dom_teni1, domik, 299, 4
+5494, prok_dom_teni2, domik, 299, 4
+
+#Бедный дом
+5495, poor_hs_4, bad, 299, 0
+5496, poor_hs_alp, bad, 299, 4
+5497, poor_hs_2, bad, 299, 0
+5498, poor_hs_3, bad, 299, 0
+5499, poor_hs_teni, bad, 299, 4
+5500, poor_hs_1, bad, 299, 0
+
+#Тренировочный зал 
+5501, shotroom_1, trena, 299, 0
+5502, shotroom_2, trena, 299, 0
+5503, shotroom_3, trena, 299, 0
+5504, shotroom_4, trena, 299, 0
+5505, shotroom_5, trena, 299, 0
+5506, shotroom_alp, trena, 299, 4
+5507, shotroom_teni, trena, 299, 4
+
+#Пряничный домик
+18200, int_pryan_1, trena, 299, 0
+18201, int_pryan_2, trena, 299, 0
+18202, int_pryan_3, trena, 299, 0
+18203, int_pryan_4, trena, 299, 0
+18204, int_pryan_5, trena, 299, 0
+18205, int_pryan_6, trena, 299, 0
+18206, int_pryan_alp, trena, 299, 4
+
+#Новая фавелла
+5508, favella_new_1, favella, 299, 0
+5509, favella_new_2, favella, 299, 0
+5510, favella_new_3, favella, 299, 0
+5511, favella_new_teni, favella, 299, 4
+
+#Новый стайлинг 
+14069, New_Style_7, style, 299, 0
+14070, New_Style_3, style, 299, 0
+14071, New_Style_alp, style, 299, 4
+14072, New_Style_2, style, 299, 0
+14073, New_Style_4, style, 299, 0
+14074, New_Style_5, style, 299, 0
+14075, New_Style_6, style, 299, 0
+14076, New_Style_1, style, 299, 0
+14077, New_Style_teni, style, 299, 4
+5542, New_Style_8, style, 299, 0
+5543, New_Style_9, style, 299, 0
+
+#Стены на элитных домах
+8326, COLBrd_001, style, 299, 4
+8327, COLBrd_002, style, 299, 4
+8328, COLBrd_003, style, 299, 4
+8329, COLBrd_004, style, 299, 4
+8330, COLBrd_005, style, 299, 4
+8331, COLBrd_006, style, 299, 4
+8332, COLBrd_007, style, 299, 4
+8333, COLBrd_008, style, 299, 4
+
+#Шинка
+5512, gar_shinka_1, shinka, 299, 0
+5513, gar_shinka_alp, shinka, 299, 4
+5514, gar_shinka_3, shinka, 299, 0
+5515, gar_shinka_2, shinka, 299, 0
+5516, gar_shinka_7, shinka, 299, 0
+5517, gar_shinka_4, shinka, 299, 0
+5518, gar_shinka_5, shinka, 299, 0
+5519, gar_shinka_6, shinka, 299, 0
+5520, gar_shinka_teni, shinka, 299, 4
+
+#Автосалон выбор авто
+5521, avsalon_scena_1, autosal, 299, 0
+5522, avsalon_scena_9, autosal, 299, 0
+5523, avsalon_scena_3, autosal, 299, 0
+5524, avsalon_scena_alp, autosal, 299, 4
+5525, avsalon_scena_2, autosal, 299, 0
+5526, avsalon_scena_4, autosal, 299, 0
+5527, avsalon_scena_5, autosal, 299, 0
+5528, avsalon_scena_6, autosal, 299, 0
+5529, avsalon_scena_7, autosal, 299, 0
+5530, avsalon_scena_8, autosal, 299, 0
+5531, avsalon_scena_teni, autosal, 299, 4
+
+#Старый автосалон
+5532, avtosalon, inty, 299, 0
+
+#Новый мотосалон сцена
+5533, new_moto_1, moto, 299, 0
+5534, new_moto_2, moto, 299, 0
+5535, new_moto_3, moto, 299, 0
+5536, new_moto_4, moto, 299, 0
+5537, new_moto_5, moto, 299, 0
+5538, new_moto_6, moto, 299, 0
+5539, new_moto_7, moto, 299, 0
+5540, new_moto_alp, moto, 299, 4
+5541, new_moto_teni, moto, 299, 4
+
+#Новое казино
+5550, New_casino_1, casino, 299, 0
+5551, New_casino_2, casino, 299, 0
+5552, New_casino_3, casino, 299, 0
+5553, New_casino_4, casino, 299, 0
+5554, New_casino_5, casino, 299, 0
+5555, New_casino_6, casino, 299, 0
+5556, New_casino_7, casino, 299, 0
+5557, New_casino_8, casino, 299, 0
+5558, New_casino_9, casino, 299, 0
+5559, New_casino_10, casino, 299, 0
+5560, New_casino_11, casino, 299, 0
+5561, New_casino_12, casino, 299, 0
+5562, New_casino_13, casino, 299, 0
+5563, New_casino_14, casino, 299, 0
+5564, New_casino_15, casino, 299, 0
+5565, New_casino_16, casino, 299, 0
+5566, New_casino_17, casino, 299, 0
+5567, New_casino_18, casino, 299, 0
+5568, New_casino_19, casino, 299, 0
+5569, New_casino_20, casino, 299, 0
+5570, New_casino_21, casino, 299, 0
+5571, New_casino_22, casino, 299, 0
+5572, New_casino_23, casino, 299, 0
+5573, New_casino_24, casino, 299, 0
+5574, New_casino_25, casino, 299, 0
+5575, New_casino_26, casino, 299, 0
+5576, New_casino_27, casino, 299, 0
+5577, New_casino_28, casino, 299, 0
+5578, New_casino_29, casino, 299, 0
+5579, New_casino_30, casino, 299, 0
+5580, New_casino_31, casino, 299, 0
+5581, New_casino_32, casino, 299, 0
+5582, New_casino_33, casino, 299, 0
+5583, New_casino_alp1, casino, 299, 4
+5584, New_casino_alp2, casino, 299, 4
+5585, New_casino_teni1, casino, 299, 4
+5586, New_casino_teni2, casino, 299, 4
+5587, New_casino_teni3, casino, 299, 4
+5588, New_casino_teni4, casino, 299, 4
+
+#Новый автосалон комерция
+5589, komerc_auto_1, aucom, 299, 0
+5590, komerc_auto_2, aucom, 299, 0
+5591, komerc_auto_3, aucom, 299, 0
+5592, komerc_auto_4, aucom, 299, 0
+5593, komerc_auto_5, aucom, 299, 0
+5594, komerc_auto_6, aucom, 299, 0
+5595, komerc_auto_alp1, aucom, 299, 4
+5596, komerc_auto_alp2, aucom, 299, 4
+5597, komerc_auto_alp3, aucom, 299, 4
+5598, komerc_auto_teni, aucom, 299, 4
+
+#Парковка для больницы
+5599, parking_hosp_1, hosp, 299, 0
+5600, parking_hosp_2, hosp, 299, 0
+5601, parking_hosp_3, hosp, 299, 0
+5602, parking_hosp_4, hosp, 299, 0
+5603, parking_hosp_alp, hosp, 299, 0
+5604, parking_hosp_teni, hosp, 299, 4
+
+#Парковка для полиции 
+5605, parking_pol_1, pol, 299, 0
+5606, parking_pol_2, pol, 299, 0
+5607, parking_pol_3, pol, 299, 0
+5608, parking_pol_4, pol, 299, 0
+5609, parking_pol_alp, pol, 299, 0
+5610, parking_pol_teni, pol, 299, 4
+
+#Парковка для армии 
+5611, parking_army_1, arm, 299, 0
+5612, parking_army_2, arm, 299, 0
+5613, parking_army_3, arm, 299, 0
+5614, parking_army_4, arm, 299, 0
+5615, parking_army_alp, arm, 299, 0
+5616, parking_army_teni, arm, 299, 4
+
+
+
+
+end
+tobj
+end
+path
+end
+2dfx
+end
+anim
+end
+txdp
+end

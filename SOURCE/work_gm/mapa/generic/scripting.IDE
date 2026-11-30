@@ -1,0 +1,73 @@
+
+# –§–∞–π–ª –æ–ø—Ä–µ–¥–µ–ª–µ–Ω–∏—è –∏–¥–µ–Ω—Ç–∏—Ñ–∏–∫–∞—Ç–æ—Ä–æ–≤ (ID) 
+# –û–±—ä–µ–∫—Ç—ã –¥–ª—è —Å–∫—Ä–∏–ø—Ç–∏–Ω–≥–∞ RioRise
+
+objs
+
+# 8544, GTASAWrench1, scripting, 100, 0   # Black City: È o do SA-MP (ID 18633)
+# 8542, petrolcan, scripting, 100, 0   # Black City: È o do SA-MP (ID 18705)
+8581, Splash_Spawner, scripting, 299, 0
+8558, vgsSairportland18, scripting, 280, 0
+8580, case_hands12, scripting, 299, 0
+8579, box_guarana01, scripting, 299, 0
+# 8553, OilCan1, scripting, 100, 0   # Black City: È o do SA-MP (ID 19621)
+# 8547, EmptyCrate1, scripting, 100, 0   # Black City: È o do SA-MP (ID 19639)
+# 8546, GreenApplesCrate1, scripting, 100, 2097156   # Black City: È o do SA-MP (ID 19637)
+# 8545, RedApplesCrate1, scripting, 100, 2097156   # Black City: È o do SA-MP (ID 19636)
+# 8551, Bandage1, scripting, 50, 0   # Black City: È o do SA-MP (ID 11747)
+8569, carrier_wagon1, scripting, 200, 0
+8559, pickaxe_mine, scripting, 100, 0
+
+# 1241, adrenaline, icons8, 100, 128   # Black City: È o do SA-MP (ID 1241)
+2040, AMMO_BOX_M1, CJ_AMMO, 30, 0
+# 1318, arrow, scripting, 100, 0   # Black City: È o do SA-MP (ID 1318)
+3096, bb_pickup, scripting, 100, 132
+# 1274, bigdollar, scripting, 100, 128   # Black City: È o do SA-MP (ID 1274)
+# 1901, chip_stack07, scripting, 100, 128   # Black City: È o do SA-MP (ID 1901)
+# 1902, chip_stack08, scripting, 100, 128   # Black City: È o do SA-MP (ID 1902)
+# 1903, chip_stack09, scripting, 100, 128   # Black City: È o do SA-MP (ID 1903)
+# 1904, chip_stack10, scripting, 100, 128   # Black City: È o do SA-MP (ID 1904)
+# 1911, chip_stack11, scripting, 100, 128   # Black City: È o do SA-MP (ID 1911)
+# 1921, chip_stack12, scripting, 100, 128   # Black City: È o do SA-MP (ID 1921)
+2680, CJ_Padlock, scripting, 60, 0
+2061, CJ_SHELLS1, scripting, 30, 0
+2228, CJ_SHOVEL, scripting, 30, 0
+# 1275, clothesp, scripting, 100, 128   # Black City: È o do SA-MP (ID 1275)
+1824, craps_table, scripting, 30, 0
+1851, dice1, scripting, 100, 128
+# 1463, DYN_WOODPILE2, scripting, 50, 128   # Black City: È o do SA-MP (ID 1463)
+# 8555, fire, scripting, 150, 0   # Black City: È o do SA-MP (ID 18688)
+# 8556, fire_bike, scripting, 100, 0   # Black City: È o do SA-MP (ID 18689)
+# 8557, fire_med, scripting, 100, 0   # Black City: È o do SA-MP (ID 18692)
+# 1239, info, scripting, 100, 128   # Black City: È o do SA-MP (ID 1239)
+13653, innerfence, scripting, 299, 4
+3106, k_poolball8, scripting, 100, 128
+2980, kb_bandit10, scripting, 100, 0
+2332, KEV_SAFE, scripting, 15, 132
+# 1313, killfrenzy2plyr, scripting, 100, 128   # Black City: È o do SA-MP (ID 1313)
+2969, level_ammobox, scripting, 30, 131072
+1829, man_safenew, scripting, 15, 132
+# 1650, petrolcanm, scripting, 40, 0   # Black City: È o do SA-MP (ID 1650)
+1899, pkr_chp_vlo07, scripting, 100, 0
+1909, pkr_chp_vlo08, scripting, 100, 0
+1910, pkr_chp_vlo09, scripting, 100, 0
+1912, pkr_chp_vlo10, scripting, 100, 0
+1913, pkr_chp_vlo11, scripting, 100, 0
+1914, pkr_chp_vlo12, scripting, 100, 0
+# 1273, property_fsale, scripting, 100, 128   # Black City: È o do SA-MP (ID 1273)
+# 1272, property_locked, scripting, 100, 128   # Black City: È o do SA-MP (ID 1272)
+2982, reel01, scripting, 100, 0
+2979, reel02, scripting, 100, 0
+2981, reel03, scripting, 100, 64
+# 1978, roulette_tbl, scripting, 30, 4   # Black City: È o do SA-MP (ID 1978)
+2221, rustylow, scripting, 30, 2097152
+13612, stuntman03, scripting, 299, 0
+# 1979, wheel_wee, scripting, 30, 4   # Black City: È o do SA-MP (ID 1979)
+# 1517, DYN_WINE_BREAK, scripting, 30, 0   # Black City: È o do SA-MP (ID 1517)
+# 1544, CJ_BEER_B_1, scripting, 30, 0   # Black City: È o do SA-MP (ID 1544)
+# 1576, drug_orange, scripting, 40, 128   # Black City: È o do SA-MP (ID 1576)
+2712, CJ_MOP, scripting, 100, 0
+2901, kmb_marijuana, scripting, 100, 4
+3000, k_poolballstp06, scripting, 100, 128
+
+end

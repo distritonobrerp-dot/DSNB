@@ -1,0 +1,9 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="hg" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ff5e6c"/>
+      <stop offset="100%" stop-color="#b81422"/>
+    </radialGradient>
+  </defs>
+  <path d="M32 56C32 56 8 41 8 22C8 13.5 14.5 7 22.5 7C27.2 7 30.5 9.5 32 12.5C33.5 9.5 36.8 7 41.5 7C49.5 7 56 13.5 56 22C56 41 32 56 32 56Z" fill="url(#hg)" stroke="#5c080f" stroke-width="2"/>
+</svg>

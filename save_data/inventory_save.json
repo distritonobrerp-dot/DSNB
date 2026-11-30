@@ -1,0 +1,273 @@
+{
+	"active_outfit_preset": 0,
+	"bag_slots": [
+		{
+			"amount": 1,
+			"item_id": "phone"
+		},
+		{
+			"amount": 746895,
+			"item_id": "bank_card"
+		},
+		{
+			"amount": 5,
+			"item_id": "car_keys"
+		},
+		{
+			"amount": 6,
+			"item_id": "black_shirt"
+		},
+		{
+			"amount": 35,
+			"item_id": "pistol"
+		},
+		{
+			"amount": 35,
+			"item_id": "pistol"
+		},
+		{
+			"amount": 14,
+			"item_id": "balaclava"
+		},
+		{
+			"amount": 34,
+			"item_id": "toolbox"
+		},
+		{
+			"amount": 5,
+			"item_id": "screwdrivers"
+		},
+		{
+			"amount": 30,
+			"item_id": "smg"
+		},
+		{
+			"amount": 30,
+			"item_id": "smg"
+		},
+		{
+			"amount": 3,
+			"item_id": "armor_vest"
+		},
+		{
+			"amount": 2,
+			"item_id": "medkit"
+		},
+		{
+			"amount": 64,
+			"item_id": "food_plate"
+		},
+		{
+			"amount": 16,
+			"item_id": "food_plate"
+		},
+		{
+			"amount": 1,
+			"item_id": "medkit"
+		},
+		null,
+		{
+			"amount": 90,
+			"item_id": "knife"
+		},
+		{
+			"amount": 1,
+			"item_id": "crown_mask"
+		},
+		{
+			"amount": 1,
+			"item_id": "black_hat"
+		},
+		{
+			"amount": 1,
+			"item_id": "donuts"
+		},
+		null,
+		{
+			"amount": 150,
+			"item_id": "rifle"
+		},
+		{
+			"amount": 150,
+			"item_id": "rifle"
+		},
+		{
+			"amount": 1,
+			"item_id": "black_shirt"
+		},
+		{
+			"amount": 1,
+			"item_id": "clown_mask"
+		},
+		null,
+		{
+			"amount": 27,
+			"item_id": "jerrycan"
+		},
+		{
+			"amount": 150,
+			"item_id": "rifle"
+		},
+		{
+			"amount": 150,
+			"item_id": "rifle"
+		}
+	],
+	"equipped_accessories": {
+		"BAG": {
+			"amount": 1,
+			"item_id": "acc_crossbody_bag"
+		},
+		"HEAD": {
+			"amount": 1,
+			"item_id": "acc_hair_crown"
+		},
+		"MASK": {
+			"amount": 1,
+			"item_id": "acc_dali_mask"
+		},
+		"NECK": {
+			"amount": 1,
+			"item_id": "acc_scarf"
+		},
+		"SHOULDER": {
+			"amount": 1,
+			"item_id": "acc_eagle"
+		},
+		"WAIST": {
+			"amount": 1,
+			"item_id": "acc_waist_lantern"
+		}
+	},
+	"google_uid": "G-106-DNRP",
+	"outfit_presets": [
+		{
+			"BAG": {
+				"amount": 1,
+				"item_id": "acc_crossbody_bag"
+			},
+			"HEAD": {
+				"amount": 1,
+				"item_id": "acc_hair_crown"
+			},
+			"MASK": {
+				"amount": 1,
+				"item_id": "acc_dali_mask"
+			},
+			"NECK": {
+				"amount": 1,
+				"item_id": "acc_scarf"
+			},
+			"SHOULDER": {
+				"amount": 1,
+				"item_id": "acc_eagle"
+			},
+			"WAIST": {
+				"amount": 1,
+				"item_id": "acc_waist_lantern"
+			}
+		},
+		{
+			"BAG": {
+				"amount": 1,
+				"item_id": "acc_crossbody_bag"
+			},
+			"HEAD": {
+				"amount": 1,
+				"item_id": "black_hat"
+			},
+			"MASK": {
+				"amount": 1,
+				"item_id": "balaclava"
+			},
+			"NECK": {
+				"amount": 1,
+				"item_id": "black_shirt"
+			},
+			"SHOULDER": null,
+			"WAIST": null
+		},
+		{
+			"BAG": null,
+			"HEAD": {
+				"amount": 1,
+				"item_id": "acc_hair_crown"
+			},
+			"MASK": {
+				"amount": 1,
+				"item_id": "crown_mask"
+			},
+			"NECK": {
+				"amount": 1,
+				"item_id": "acc_scarf"
+			},
+			"SHOULDER": {
+				"amount": 1,
+				"item_id": "acc_eagle"
+			},
+			"WAIST": {
+				"amount": 1,
+				"item_id": "acc_waist_lantern"
+			}
+		}
+	],
+	"player_info": {
+		"armor": 85,
+		"dirty_money": 45000,
+		"exp_current": 52,
+		"exp_max": 108,
+		"google_uid": "G-106-DNRP",
+		"health": 95,
+		"hunger": 82,
+		"id": 106,
+		"level": 18,
+		"name": "Sr Smoker",
+		"role": "CEO / DEV",
+		"vip_coins": 250
+	},
+	"vehicle_slots": [
+		{
+			"amount": 50,
+			"item_id": "jerrycan"
+		},
+		{
+			"amount": 10,
+			"item_id": "toolbox"
+		},
+		{
+			"amount": 150,
+			"item_id": "rifle"
+		},
+		{
+			"amount": 5,
+			"item_id": "armor_vest"
+		},
+		null,
+		null,
+		null,
+		null,
+		null,
+		null,
+		null,
+		null,
+		null,
+		null,
+		null,
+		null,
+		null,
+		null,
+		null,
+		null,
+		null,
+		null,
+		null,
+		null,
+		null,
+		null,
+		null,
+		null,
+		null,
+		null
+	],
+	"version": 2
+}

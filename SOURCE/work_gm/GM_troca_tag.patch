@@ -1,0 +1,291 @@
+--- /tmp/gm_original/gamemodes/GM.pwn	2026-11-25 20:29:21.000000000 +0000
++++ gamemodes/GM.pwn	2026-11-26 00:10:49.535493393 +0000
+@@ -147,6 +147,11 @@
+ #define SKIN_NPC_FAMILIA                                                        4
+ #define MAX_NPC_POINTS                                                          30
+ #define ARQ_NPC_POINTS                                                          "NPC_Points.ini"
++#define D_TROCA_CONVITE                                                         7100
++#define D_TROCA_ITENS                                                           7101
++#define D_TROCA_DINHEIRO                                                        7102
++#define D_TROCA_CONFIRMACAO                                                     7103
++#define MAX_TROCA_SLOTS                                                         3
+ 
+ #define varGet(%0)      getproperty(0,%0)
+ #define varSet(%0,%1)   setproperty(0, %0, %1)
+@@ -465,6 +470,15 @@
+ new bool:InvSkin[MAX_PLAYERS][MAX_SKINS_LOJA];
+ //
+ new STREAMER_TAG_3D_TEXT_LABEL:NickLabel[MAX_PLAYERS];
++new PlayerText:TradeTD[MAX_PLAYERS][10];
++new TradeParceiro[MAX_PLAYERS];
++new TradeConviteDe[MAX_PLAYERS];
++new bool:TradeAtiva[MAX_PLAYERS];
++new bool:TradeConfirmou[MAX_PLAYERS];
++new TradeDinheiro[MAX_PLAYERS];
++new TradeOfertaTipo[MAX_PLAYERS][MAX_TROCA_SLOTS];
++new TradeItemMap[MAX_PLAYERS][32];
++new TradeItemQtd[MAX_PLAYERS];
+ //
+ new bool:IntAtivo[MAX_INT];
+ new bool:IntPronto[MAX_INT];
+@@ -1298,6 +1312,12 @@
+     PlayerVIP[playerid] = false; InvCelular[playerid] = false; GuiaEtapa[playerid] = 0; MuteAte[playerid] = 0;
+     Inviz[playerid] = false;
+     NickLabel[playerid] = STREAMER_TAG_3D_TEXT_LABEL:INVALID_STREAMER_ID;
++    TradeParceiro[playerid] = INVALID_PLAYER_ID;
++    TradeConviteDe[playerid] = INVALID_PLAYER_ID;
++    TradeAtiva[playerid] = false;
++    TradeConfirmou[playerid] = false;
++    TradeDinheiro[playerid] = 0;
++    for(new ts = 0; ts < MAX_TROCA_SLOTS; ts++) TradeOfertaTipo[playerid][ts] = 0;
+     CofTick[playerid] = 0;
+     info[playerid][Material] = 0;
+     info[playerid][Banco] = 0;
+@@ -1404,6 +1424,8 @@
+     DisablePlayerCheckpoint(playerid);
+     DisablePlayerRaceCheckpoint(playerid);
+     GPSAmbulancia[playerid] = false;
++    if(TradeAtiva[playerid]) CancelarTroca(playerid, "A troca foi cancelada porque um jogador saiu.");
++    else if(TradeConviteDe[playerid] != INVALID_PLAYER_ID) TradeConviteDe[playerid] = INVALID_PLAYER_ID;
+     if(IsValidDynamic3DTextLabel(NickLabel[playerid])) DestroyDynamic3DTextLabel(NickLabel[playerid]);
+     NickLabel[playerid] = STREAMER_TAG_3D_TEXT_LABEL:INVALID_STREAMER_ID;
+     Inviz[playerid] = false;
+@@ -2117,8 +2139,212 @@
+     return PararAnimacaoPlayer(playerid);
+ }
+ 
++stock TradeNomeItem(tipo, destino[], tamanho)
++{
++    if(tipo == 1) format(destino, tamanho, "Comida");
++    else if(tipo == 2) format(destino, tamanho, "Kit medico");
++    else if(tipo == 3) format(destino, tamanho, "Mascara");
++    else if(tipo == 4) format(destino, tamanho, "Celular");
++    else if(tipo >= 100 && tipo < 100 + MAX_ARMAS) format(destino, tamanho, "Arma: %s", ArmaNome[tipo - 100]);
++    else if(tipo >= 200 && tipo < 200 + MAX_SKINS_LOJA) format(destino, tamanho, "Skin: %d", SkinLoja[tipo - 200]);
++    else format(destino, tamanho, "Vazio");
++    return 1;
++}
++
++stock TradeTemOferta(playerid, tipo)
++{
++    for(new i = 0; i < MAX_TROCA_SLOTS; i++) if(TradeOfertaTipo[playerid][i] == tipo) return 1;
++    return 0;
++}
++
++stock TradePodeReceberItem(playerid, tipo)
++{
++    if(tipo == 4) return !InvCelular[playerid];
++    if(tipo >= 200 && tipo < 200 + MAX_SKINS_LOJA) return !InvSkin[playerid][tipo - 200];
++    return 1;
++}
++
++stock TradePossuiItem(playerid, tipo)
++{
++    if(tipo == 1) return InvComida[playerid] > 0;
++    if(tipo == 2) return InvKitMedico[playerid] > 0;
++    if(tipo == 3) return InvMascara[playerid] > 0;
++    if(tipo == 4) return InvCelular[playerid];
++    if(tipo >= 100 && tipo < 100 + MAX_ARMAS) return InvArma[playerid][tipo - 100] > 0 && InvMunicao[playerid][tipo - 100] > 0;
++    if(tipo >= 200 && tipo < 200 + MAX_SKINS_LOJA) return InvSkin[playerid][tipo - 200];
++    return 0;
++}
++
++stock TradeAdicionarItem(playerid, tipo)
++{
++    if(!TradeAtiva[playerid] || !TradePossuiItem(playerid, tipo)) return 0;
++    if(TradeTemOferta(playerid, tipo)) return SCM(playerid, -1, "TROCA: Esse item ja esta ofertado.");
++    for(new i = 0; i < MAX_TROCA_SLOTS; i++)
++    {
++        if(TradeOfertaTipo[playerid][i] == 0)
++        {
++            TradeOfertaTipo[playerid][i] = tipo;
++            TradeConfirmou[playerid] = false;
++            new p = TradeParceiro[playerid];
++            TradeConfirmou[p] = false;
++            TradeAtualizarTela(playerid); TradeAtualizarTela(p);
++            return 1;
++        }
++    }
++    return SCM(playerid, -1, "TROCA: Seus tres slots de itens ja estao ocupados.");
++}
++
++stock TradeMontarListaItens(playerid)
++{
++    new texto[900], linha[96], tipo, nome[48];
++    texto[0] = EOS; TradeItemQtd[playerid] = 0;
++    if(InvComida[playerid] > 0) { tipo = 1; TradeItemMap[playerid][TradeItemQtd[playerid]++] = tipo; TradeNomeItem(tipo, nome, sizeof(nome)); format(linha, sizeof(linha), "%s (%d)\n", nome, InvComida[playerid]); strcat(texto, linha, sizeof(texto)); }
++    if(InvKitMedico[playerid] > 0) { tipo = 2; TradeItemMap[playerid][TradeItemQtd[playerid]++] = tipo; TradeNomeItem(tipo, nome, sizeof(nome)); format(linha, sizeof(linha), "%s (%d)\n", nome, InvKitMedico[playerid]); strcat(texto, linha, sizeof(texto)); }
++    if(InvMascara[playerid] > 0) { tipo = 3; TradeItemMap[playerid][TradeItemQtd[playerid]++] = tipo; TradeNomeItem(tipo, nome, sizeof(nome)); format(linha, sizeof(linha), "%s (%d)\n", nome, InvMascara[playerid]); strcat(texto, linha, sizeof(texto)); }
++    if(InvCelular[playerid]) { tipo = 4; TradeItemMap[playerid][TradeItemQtd[playerid]++] = tipo; TradeNomeItem(tipo, nome, sizeof(nome)); format(linha, sizeof(linha), "%s\n", nome); strcat(texto, linha, sizeof(texto)); }
++    for(new i = 0; i < MAX_ARMAS; i++) if(InvArma[playerid][i] && InvMunicao[playerid][i] > 0) { tipo = 100 + i; TradeItemMap[playerid][TradeItemQtd[playerid]++] = tipo; TradeNomeItem(tipo, nome, sizeof(nome)); format(linha, sizeof(linha), "%s (%d balas)\n", nome, InvMunicao[playerid][i]); strcat(texto, linha, sizeof(texto)); }
++    for(new i = 0; i < MAX_SKINS_LOJA; i++) if(InvSkin[playerid][i]) { tipo = 200 + i; TradeItemMap[playerid][TradeItemQtd[playerid]++] = tipo; TradeNomeItem(tipo, nome, sizeof(nome)); format(linha, sizeof(linha), "%s\n", nome); strcat(texto, linha, sizeof(texto)); }
++    if(!TradeItemQtd[playerid]) return SCM(playerid, -1, "TROCA: Voce nao possui itens negociaveis.");
++    return ShowPlayerDialog(playerid, D_TROCA_ITENS, DIALOG_STYLE_LIST, "Escolha um item", texto, "Ofertar", "Voltar");
++}
++
++stock TradeAtualizarTela(playerid)
++{
++    if(!TradeAtiva[playerid]) return 0;
++    new p = TradeParceiro[playerid], nome[48], texto[96], i;
++    for(i = 0; i < MAX_TROCA_SLOTS; i++)
++    {
++        if(TradeOfertaTipo[playerid][i]) { TradeNomeItem(TradeOfertaTipo[playerid][i], nome, sizeof(nome)); format(texto, sizeof(texto), "%s", nome); }
++        else format(texto, sizeof(texto), "Slot %d\nVazio", i + 1);
++        PlayerTextDrawSetString(playerid, TradeTD[playerid][i + 1], texto);
++        if(TradeOfertaTipo[p][i]) { TradeNomeItem(TradeOfertaTipo[p][i], nome, sizeof(nome)); format(texto, sizeof(texto), "%s", nome); }
++        else format(texto, sizeof(texto), "Slot %d\nVazio", i + 1);
++        PlayerTextDrawSetString(playerid, TradeTD[playerid][i + 4], texto);
++    }
++    format(texto, sizeof(texto), "Seu dinheiro: $%d\nClique para alterar", TradeDinheiro[playerid]); PlayerTextDrawSetString(playerid, TradeTD[playerid][7], texto);
++    format(texto, sizeof(texto), "%s: $%d", PlayerName(p), TradeDinheiro[p]); PlayerTextDrawSetString(playerid, TradeTD[playerid][8], texto);
++    PlayerTextDrawShow(playerid, TradeTD[playerid][1]); PlayerTextDrawShow(playerid, TradeTD[playerid][2]); PlayerTextDrawShow(playerid, TradeTD[playerid][3]);
++    PlayerTextDrawShow(playerid, TradeTD[playerid][4]); PlayerTextDrawShow(playerid, TradeTD[playerid][5]); PlayerTextDrawShow(playerid, TradeTD[playerid][6]); PlayerTextDrawShow(playerid, TradeTD[playerid][7]); PlayerTextDrawShow(playerid, TradeTD[playerid][8]);
++    return 1;
++}
++
++stock TradeCriarTela(playerid)
++{
++    new Float:x[10] = {70.0, 75.0, 140.0, 205.0, 325.0, 390.0, 455.0, 75.0, 325.0, 245.0};
++    new Float:y[10] = {80.0, 125.0, 125.0, 125.0, 125.0, 125.0, 125.0, 190.0, 190.0, 220.0};
++    new textos[10][32] = {"TROCA", "Slot 1\nVazio", "Slot 2\nVazio", "Slot 3\nVazio", "Slot 1\nVazio", "Slot 2\nVazio", "Slot 3\nVazio", "Seu dinheiro: $0", "Parceiro: $0", "CONFIRMAR\n/cancelartroca"};
++    for(new i = 0; i < 10; i++)
++    {
++        TradeTD[playerid][i] = PlayerTextDrawCreate(playerid, x[i], y[i], textos[i]);
++        PlayerTextDrawLetterSize(playerid, TradeTD[playerid][i], 0.22, 1.0);
++        PlayerTextDrawColor(playerid, TradeTD[playerid][i], 0xFFFFFFFF);
++        PlayerTextDrawBoxColor(playerid, TradeTD[playerid][i], (i == 9) ? 0xAA2222CC : 0x202A35DD);
++        PlayerTextDrawUseBox(playerid, TradeTD[playerid][i], 1);
++        PlayerTextDrawTextSize(playerid, TradeTD[playerid][i], x[i] + ((i == 0) ? 250.0 : 58.0), y[i] + ((i == 0) ? 20.0 : 38.0));
++        PlayerTextDrawSetSelectable(playerid, TradeTD[playerid][i], (i >= 1));
++        PlayerTextDrawShow(playerid, TradeTD[playerid][i]);
++    }
++    SelectTextDraw(playerid, 0x33AAFFFF);
++    TradeAtualizarTela(playerid);
++    return 1;
++}
++
++stock TradeFecharTela(playerid)
++{
++    for(new i = 0; i < 10; i++) { PlayerTextDrawHide(playerid, TradeTD[playerid][i]); PlayerTextDrawDestroy(playerid, TradeTD[playerid][i]); }
++    CancelSelectTextDraw(playerid); return 1;
++}
++
++stock CancelarTroca(playerid, const motivo[])
++{
++    new p = TradeParceiro[playerid];
++    if(TradeAtiva[playerid]) { TradeFecharTela(playerid); TradeAtiva[playerid] = false; }
++    TradeParceiro[playerid] = INVALID_PLAYER_ID; TradeConfirmou[playerid] = false; TradeDinheiro[playerid] = 0;
++    for(new i = 0; i < MAX_TROCA_SLOTS; i++) TradeOfertaTipo[playerid][i] = 0;
++    if(p != INVALID_PLAYER_ID && IsPlayerConnected(p) && TradeAtiva[p])
++    {
++        SCM(p, -1, motivo); TradeFecharTela(p); TradeAtiva[p] = false; TradeParceiro[p] = INVALID_PLAYER_ID; TradeConfirmou[p] = false; TradeDinheiro[p] = 0;
++        for(new i = 0; i < MAX_TROCA_SLOTS; i++) TradeOfertaTipo[p][i] = 0;
++    }
++    return 1;
++}
++
++stock TradeTransferirItem(de, tipo)
++{
++    if(tipo == 1) { InvComida[de]++; return 1; }
++    if(tipo == 2) { InvKitMedico[de]++; return 1; }
++    if(tipo == 3) { InvMascara[de]++; return 1; }
++    if(tipo == 4) { InvCelular[de] = true; return 1; }
++    if(tipo >= 100 && tipo < 100 + MAX_ARMAS) { InvArma[de][tipo - 100] = 1; InvMunicao[de][tipo - 100] += InvMunicao[TradeParceiro[de]][tipo - 100]; return 1; }
++    if(tipo >= 200 && tipo < 200 + MAX_SKINS_LOJA) { InvSkin[de][tipo - 200] = true; return 1; }
++    return 0;
++}
++
++stock TradeRetirarItem(de, tipo)
++{
++    if(tipo == 1) { InvComida[de]--; return 1; }
++    if(tipo == 2) { InvKitMedico[de]--; return 1; }
++    if(tipo == 3) { InvMascara[de]--; return 1; }
++    if(tipo == 4) { InvCelular[de] = false; return 1; }
++    if(tipo >= 100 && tipo < 100 + MAX_ARMAS) { InvArma[de][tipo - 100] = 0; InvMunicao[de][tipo - 100] = 0; return 1; }
++    if(tipo >= 200 && tipo < 200 + MAX_SKINS_LOJA) { InvSkin[de][tipo - 200] = false; return 1; }
++    return 0;
++}
++
++stock FinalizarTroca(a, b)
++{
++    if(!TradeAtiva[a] || TradeParceiro[a] != b || !TradeConfirmou[a] || !TradeConfirmou[b]) return 0;
++    if(GetPlayerMoney(a) < TradeDinheiro[a] || GetPlayerMoney(b) < TradeDinheiro[b]) return CancelarTroca(a, "TROCA: Saldo insuficiente. A troca foi cancelada.");
++    for(new i = 0; i < MAX_TROCA_SLOTS; i++) {
++        if(TradeOfertaTipo[a][i] && (!TradePossuiItem(a, TradeOfertaTipo[a][i]) || !TradePodeReceberItem(b, TradeOfertaTipo[a][i]))) return CancelarTroca(a, "TROCA: Um item nao esta mais disponivel. A troca foi cancelada.");
++        if(TradeOfertaTipo[b][i] && (!TradePossuiItem(b, TradeOfertaTipo[b][i]) || !TradePodeReceberItem(a, TradeOfertaTipo[b][i]))) return CancelarTroca(a, "TROCA: Um item nao esta mais disponivel. A troca foi cancelada.");
++    }
++    for(new i = 0; i < MAX_TROCA_SLOTS; i++) { if(TradeOfertaTipo[a][i]) { new tipo = TradeOfertaTipo[a][i]; TradeRetirarItem(a, tipo); TradeTransferirItem(b, tipo); } if(TradeOfertaTipo[b][i]) { new tipo2 = TradeOfertaTipo[b][i]; TradeRetirarItem(b, tipo2); TradeTransferirItem(a, tipo2); } }
++    GivePlayerMoney(a, -TradeDinheiro[a] + TradeDinheiro[b]); GivePlayerMoney(b, -TradeDinheiro[b] + TradeDinheiro[a]);
++    SalvarDados(a); SalvarDados(b); SCM(a, -1, "TROCA: Concluida com sucesso."); SCM(b, -1, "TROCA: Concluida com sucesso.");
++    CancelarTroca(a, ""); return 1;
++}
++
++CMD:trocar(playerid, params[])
++{
++    new id; if(!LogadoOk(playerid)) return 1;
++    if(sscanf(params, "u", id)) return SCM(playerid, -1, "Uso: /trocar [ID]");
++    if(!IsPlayerConnected(id) || id == playerid) return SCM(playerid, -1, "TROCA: Jogador invalido.");
++    if(TradeAtiva[playerid] || TradeAtiva[id]) return SCM(playerid, -1, "TROCA: Um dos jogadores ja esta em uma troca.");
++    new Float:x, Float:y, Float:z; GetPlayerPos(id, x, y, z);
++    if(!IsPlayerInRangeOfPoint(playerid, 5.0, x, y, z)) return SCM(playerid, -1, "TROCA: Fique perto do jogador.");
++    TradeConviteDe[id] = playerid; ShowPlayerDialog(id, D_TROCA_CONVITE, DIALOG_STYLE_MSGBOX, "Convite de troca", "Voce recebeu um convite de troca.\nDeseja aceitar?", "Aceitar", "Recusar");
++    return SCM(playerid, -1, "TROCA: Convite enviado.");
++}
++
++CMD:cancelartroca(playerid, params[])
++{
++    #pragma unused params
++    if(!TradeAtiva[playerid]) return SCM(playerid, -1, "TROCA: Voce nao esta em uma troca.");
++    return CancelarTroca(playerid, "TROCA: O parceiro cancelou a troca.");
++}
++
+ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
+ {
++    if(dialogid == D_TROCA_CONVITE)
++    {
++        new de = TradeConviteDe[playerid]; TradeConviteDe[playerid] = INVALID_PLAYER_ID;
++        if(!response || de == INVALID_PLAYER_ID || !IsPlayerConnected(de)) return 1;
++        if(TradeAtiva[de] || TradeAtiva[playerid]) return SCM(playerid, -1, "TROCA: A troca nao esta mais disponivel.");
++        TradeParceiro[playerid] = de; TradeParceiro[de] = playerid; TradeAtiva[playerid] = true; TradeAtiva[de] = true;
++        TradeCriarTela(playerid); TradeCriarTela(de); return 1;
++    }
++    if(dialogid == D_TROCA_ITENS)
++    {
++        if(response && listitem >= 0 && listitem < TradeItemQtd[playerid]) TradeAdicionarItem(playerid, TradeItemMap[playerid][listitem]);
++        return 1;
++    }
++    if(dialogid == D_TROCA_DINHEIRO)
++    {
++        if(response) { new valor = strval(inputtext); if(valor < 0 || valor > GetPlayerMoney(playerid)) return SCM(playerid, -1, "TROCA: Valor invalido ou saldo insuficiente."); TradeDinheiro[playerid] = valor; TradeConfirmou[playerid] = false; TradeConfirmou[TradeParceiro[playerid]] = false; TradeAtualizarTela(playerid); TradeAtualizarTela(TradeParceiro[playerid]); }
++        return 1;
++    }
++    if(dialogid == D_TROCA_CONFIRMACAO) return 1;
+     if(EmpregoTratarDialog(playerid, dialogid, response)) return 1;
+     if(dialogid == D_FAMILIA_NOME)
+     {
+@@ -2537,6 +2763,14 @@
+ 
+ public OnPlayerClickPlayerTextDraw(playerid, PlayerText:playertextid)
+ {
++    if(TradeAtiva[playerid])
++    {
++        if(playertextid == TradeTD[playerid][1] || playertextid == TradeTD[playerid][2] || playertextid == TradeTD[playerid][3]) return TradeMontarListaItens(playerid);
++        if(playertextid == TradeTD[playerid][7]) return ShowPlayerDialog(playerid, D_TROCA_DINHEIRO, DIALOG_STYLE_INPUT, "Dinheiro na troca", "Digite o valor em dinheiro:", "Usar", "Cancelar");
++        if(playertextid == TradeTD[playerid][9]) { TradeConfirmou[playerid] = true; SCM(playerid, -1, "TROCA: Confirmacao registrada. Use /cancelartroca para cancelar."); if(TradeConfirmou[TradeParceiro[playerid]]) return FinalizarTroca(playerid, TradeParceiro[playerid]); return 1; }
++        if(playertextid == TradeTD[playerid][8]) return 1;
++        if(playertextid == TradeTD[playerid][0]) return 1;
++    }
+     if(playertextid != INVALID_PLAYER_TEXT_DRAW)
+ 	{
+         if(playertextid == TextdrawRegistro[7][playerid]) // Botao Senha
+@@ -6051,8 +6285,8 @@
+     new txt[64];
+     if(FamiliaID[playerid] >= 0 && FamiliaID[playerid] < MAX_FAMILIAS && FamiliaAtiva[FamiliaID[playerid]])
+     {
+-        if(Trabalhando[playerid] == 1) format(txt, sizeof(txt), "[%s] [ADM] %s (%d)", FamiliaNome[FamiliaID[playerid]], PlayerName(playerid), playerid);
+-        else format(txt, sizeof(txt), "[%s] %s (%d)", FamiliaNome[FamiliaID[playerid]], PlayerName(playerid), playerid);
++        if(Trabalhando[playerid] == 1) format(txt, sizeof(txt), "[%s]\n[ADM] %s (%d)", FamiliaNome[FamiliaID[playerid]], PlayerName(playerid), playerid);
++        else format(txt, sizeof(txt), "[%s]\n%s (%d)", FamiliaNome[FamiliaID[playerid]], PlayerName(playerid), playerid);
+     }
+     else if(Trabalhando[playerid] == 1) format(txt, sizeof(txt), "[ADM] %s (%d)", PlayerName(playerid), playerid);
+     else format(txt, sizeof(txt), "%s (%d)", PlayerName(playerid), playerid);

@@ -1,0 +1,574 @@
+objs
+
+14976, CR_cont_BR, arcadia, 299, 0
+14977, CR_cont_BR_LD, arcadia, 299, 0
+14978, CR_cont_BR_PR, arcadia, 299, 0
+14979, CR_cont_BR_RD, arcadia, 299, 0
+14980, CR_cont_ER, arcadia, 299, 0
+14981, CR_cont_ER_LD, arcadia, 299, 0
+14982, CR_cont_ER_RD, arcadia, 299, 0
+14983, CR_cont_JP, arcadia, 299, 0
+14984, CR_cont_JP_LD, arcadia, 299, 0
+14985, CR_cont_JP_RD, arcadia, 299, 0
+14986, CR_cont_UAE, arcadia, 299, 0
+14987, CR_cont_UAE_LD, arcadia, 299, 0
+14988, CR_cont_UAE_RD, arcadia, 299, 0
+14989, CR_cont_USA, arcadia, 299, 0
+14990, CR_cont_USA_LD, arcadia, 299, 0
+14991, CR_cont_USA_RD, arcadia, 299, 0
+14999, gold_cnt_bmbd, arcadia, 299, 0
+15000, gold_container, arcadia, 299, 0
+14529, Tparking_slot01, , 299, 0
+
+13803, bucket02, arcadia, 299, 0
+# 13804, bucket01, arcadia, 299, 0   # Black City: � o do SA-MP (ID 19468)
+
+13210, bRIOprop105, arcadia, 299, 0
+13211, bRIOprop106, arcadia, 299, 0
+13212, bRIOprop107, arcadia, 299, 0
+13213, bRIOprop108, arcadia, 299, 0
+13214, bRIOprop110, arcadia, 299, 0
+13215, bRIOprop111, arcadia, 299, 0
+13216, bRIOprop109, arcadia, 299, 0
+13217, bRIOprop252, arcadia, 299, 0
+13218, bRIOprop253, arcadia, 299, 0
+13219, bRIOprop254, arcadia, 299, 0
+13220, bRIOprop001, arcadia, 299, 0
+13221, bRIOprop055, arcadia, 299, 0
+13222, bRIOprop056, arcadia, 299, 0
+13223, bRIOprop057, arcadia, 299, 0
+13224, bRIOprop058, arcadia, 299, 0
+13225, bRIOprop062, arcadia, 299, 0
+13226, bRIOprop063, arcadia, 299, 0
+13227, bRIOprop064, arcadia, 299, 0
+13228, bRIOprop065, arcadia, 299, 0
+13229, bRIOprop066, arcadia, 299, 0
+13230, bRIOprop067, arcadia, 299, 0
+13231, bRIOprop068, arcadia, 299, 0
+13232, bRIOprop070, arcadia, 299, 0
+13233, bRIOprop071, arcadia, 299, 0
+13234, bRIOprop072, arcadia, 299, 0
+13235, bRIOprop073, arcadia, 299, 0
+13236, bRIOprop074, arcadia, 299, 0
+13237, bRIOprop075, arcadia, 299, 0
+13238, bRIOprop076, arcadia, 299, 0
+13239, bRIOprop077, arcadia, 299, 0
+13240, bRIOprop078, arcadia, 299, 0
+13241, bRIOprop079, arcadia, 299, 0
+13242, bRIOprop080, arcadia, 299, 0
+13243, bRIOprop081, arcadia, 299, 0
+13244, bRIOprop082, arcadia, 299, 0
+13245, bRIOprop083, arcadia, 299, 0
+13246, bRIOprop084, arcadia, 299, 0
+13247, bRIOprop085, arcadia, 299, 0
+13248, bRIOprop086, arcadia, 299, 0
+13249, bRIOprop088, arcadia, 299, 0
+13250, bRIOprop089, arcadia, 299, 0
+13251, bRIOprop090, arcadia, 299, 0
+13252, bRIOprop091, arcadia, 299, 0
+13253, bRIOprop094, arcadia, 299, 0
+13254, bRIOprop095, arcadia, 299, 0
+13255, bRIOprop096, arcadia, 299, 0
+13256, bRIOprop097, arcadia, 299, 0
+13257, bRIOprop098, arcadia, 299, 0
+13258, bRIOprop099, arcadia, 299, 0
+13259, bRIOprop100, arcadia, 299, 0
+13260, bRIOprop114, arcadia, 299, 0
+13261, bRIOprop115, arcadia, 299, 0
+13262, bRIOprop092, arcadia, 299, 0
+13263, bRIOprop031, arcadia, 299, 0
+13264, bRIOprop093, arcadia, 299, 0
+13265, bRIOprop025, arcadia, 299, 0
+13266, bRIOprop028, arcadia, 299, 0
+13267, bRIOprop030, arcadia, 299, 0
+13268, bRIOprop032, arcadia, 299, 0
+13269, bRIOprop029, arcadia, 299, 0
+13270, bRIOprop027, arcadia, 299, 0
+13271, bRIOprop002, arcadia, 299, 0
+13272, bRIOprop003, arcadia, 299, 0
+13273, bRIOprop004, arcadia, 299, 0
+13274, bRIOprop005, arcadia, 299, 0
+13275, bRIOprop006, arcadia, 299, 0
+13276, bRIOprop007, arcadia, 299, 0
+13277, bRIOprop008, arcadia, 299, 0
+13278, bRIOprop009, arcadia, 299, 0
+13279, bRIOprop010, arcadia, 299, 0
+13280, bRIOprop011, arcadia, 299, 0
+13281, bRIOprop012, arcadia, 299, 0
+13282, bRIOprop013, arcadia, 299, 0
+13283, bRIOprop014, arcadia, 299, 0
+13284, bRIOprop015, arcadia, 299, 0
+13285, bRIOprop023, arcadia, 299, 0
+13286, bRIOprop024, arcadia, 299, 0
+13287, bRIOprop033, arcadia, 299, 0
+13288, bRIOprop034, arcadia, 299, 0
+13289, bRIOprop035, arcadia, 299, 0
+13290, bRIOprop036, arcadia, 299, 0
+13291, bRIOprop037, arcadia, 299, 0
+13292, bRIOprop038, arcadia, 299, 0
+13293, bRIOprop039, arcadia, 299, 0
+13294, bRIOprop040, arcadia, 299, 0
+13295, bRIOprop041, arcadia, 299, 0
+13296, bRIOprop042, arcadia, 299, 0
+13297, bRIOprop043, arcadia, 299, 0
+13298, bRIOprop112, arcadia, 299, 0
+13299, bRIOprop113, arcadia, 299, 0
+13300, bRIOprop016, arcadia, 299, 0
+13301, bRIOprop017, arcadia, 299, 0
+13302, bRIOprop018, arcadia, 299, 0
+13303, bRIOprop019, arcadia, 299, 0
+13304, bRIOprop020, arcadia, 299, 0
+13305, bRIOprop021, arcadia, 299, 0
+13306, bRIOprop022, arcadia, 299, 0
+13307, bRIOprop045, arcadia, 299, 0
+13308, bRIOprop047, arcadia, 299, 0
+13309, bRIOprop048, arcadia, 299, 0
+13310, bRIOprop049, arcadia, 299, 0
+13311, bRIOprop050, arcadia, 299, 0
+13312, bRIOprop051, arcadia, 299, 0
+13313, bRIOprop052, arcadia, 299, 0
+13314, bRIOprop053, arcadia, 299, 0
+13315, bRIOprop054, arcadia, 299, 0
+13316, bRIOprop059, arcadia, 299, 0
+13317, bRIOprop060, arcadia, 299, 0
+13318, bRIOprop061, arcadia, 299, 0
+13319, bRIOprop101, arcadia, 299, 0
+13320, bRIOprop102, arcadia, 299, 0
+13321, bRIOprop116, arcadia, 299, 0
+13322, bRIOprop120, arcadia, 299, 0
+13323, bRIOprop119, arcadia, 299, 0
+13324, bRIOprop118, arcadia, 299, 0
+13325, bRIOprop117, arcadia, 299, 0
+13326, bRIOprop121, arcadia, 299, 0
+13327, bRIOprop122, arcadia, 299, 0
+13328, bRIOprop123, arcadia, 299, 0
+13329, bRIOprop124, arcadia, 299, 0
+13330, bRIOprop125, arcadia, 299, 0
+13331, bRIOprop135, arcadia, 299, 0
+13332, bRIOprop142, arcadia, 299, 0
+13333, bRIOprop143, arcadia, 299, 0
+13334, bRIOprop137, arcadia, 299, 0
+13335, bRIOprop138, arcadia, 299, 0
+13336, bRIOprop139, arcadia, 299, 0
+13337, bRIOprop127, arcadia, 299, 0
+13338, bRIOprop144, arcadia, 299, 0
+13339, bRIOprop141, arcadia, 299, 0
+13340, bRIOprop145, arcadia, 299, 0
+13341, bRIOprop126, arcadia, 299, 0
+13342, bRIOprop146, arcadia, 299, 0
+13343, bRIOprop147, arcadia, 299, 0
+13344, bRIOprop149, arcadia, 299, 0
+13345, bRIOprop150, arcadia, 299, 0
+13346, bRIOprop151, arcadia, 299, 0
+13347, bRIOprop152, arcadia, 299, 0
+13348, bRIOprop153, arcadia, 299, 0
+13349, bRIOprop154, arcadia, 299, 0
+13350, bRIOprop128, arcadia, 299, 0
+13351, bRIOprop129, arcadia, 299, 0
+13352, bRIOprop130, arcadia, 299, 0
+13353, bRIOprop131, arcadia, 299, 0
+13354, bRIOprop132, arcadia, 299, 0
+13355, bRIOprop133, arcadia, 299, 0
+13356, bRIOprop134, arcadia, 299, 0
+13357, bRIOprop163, arcadia, 299, 0
+13358, bRIOprop157, arcadia, 299, 0
+13359, bRIOprop158, arcadia, 299, 0
+13360, bRIOprop156, arcadia, 299, 0
+13361, bRIOprop159, arcadia, 299, 0
+13362, bRIOprop155, arcadia, 299, 0
+13363, bRIOprop160, arcadia, 299, 0
+13364, bRIOprop168, arcadia, 299, 0
+13365, bRIOprop164, arcadia, 299, 0
+13366, bRIOprop165, arcadia, 299, 0
+13367, bRIOprop166, arcadia, 299, 0
+13368, bRIOprop167, arcadia, 299, 0
+13369, bRIOprop169, arcadia, 299, 0
+13370, bRIOprop170, arcadia, 299, 0
+13371, bRIOprop171, arcadia, 299, 0
+13372, bRIOprop172, arcadia, 299, 0
+13373, bRIOprop173, arcadia, 299, 0
+13374, bRIOprop174, arcadia, 299, 0
+13375, bRIOprop175, arcadia, 299, 0
+13376, bRIOprop176, arcadia, 299, 0
+13377, bRIOprop177, arcadia, 299, 0
+13378, bRIOprop178, arcadia, 299, 0
+13379, bRIOprop179, arcadia, 299, 0
+13380, bRIOprop180, arcadia, 299, 0
+13381, bRIOprop181, arcadia, 299, 0
+13382, bRIOprop182, arcadia, 299, 0
+13383, bRIOprop183, arcadia, 299, 0
+13384, bRIOprop184, arcadia, 299, 0
+13385, bRIOprop185, arcadia, 299, 0
+13386, bRIOprop186, arcadia, 299, 0
+13387, bRIOprop187, arcadia, 299, 0
+13388, bRIOprop188, arcadia, 299, 0
+13389, bRIOprop189, arcadia, 299, 0
+13390, bRIOprop190, arcadia, 299, 0
+13391, bRIOprop191, arcadia, 299, 0
+13392, bRIOprop192, arcadia, 299, 0
+13393, bRIOprop193, arcadia, 299, 0
+13394, bRIOprop194, arcadia, 299, 0
+13395, bRIOprop195, arcadia, 299, 0
+13396, bRIOprop196, arcadia, 299, 0
+13397, bRIOprop197, arcadia, 299, 0
+13398, bRIOprop198, arcadia, 299, 0
+13399, bRIOprop199, arcadia, 299, 0
+13400, bRIOprop200, arcadia, 299, 0
+13401, bRIOprop201, arcadia, 299, 0
+13402, bRIOprop202, arcadia, 299, 0
+13403, bRIOprop203, arcadia, 299, 0
+13404, bRIOprop204, arcadia, 299, 0
+13405, bRIOprop205, arcadia, 299, 0
+13406, bRIOprop206, arcadia, 299, 0
+13407, bRIOprop208, arcadia, 299, 0
+13408, bRIOprop223, arcadia, 299, 0
+13409, bRIOprop233, arcadia, 299, 0
+13410, bRIOprop232, arcadia, 299, 0
+13411, bRIOprop224, arcadia, 299, 0
+13412, bRIOprop234, arcadia, 299, 0
+13413, bRIOprop231, arcadia, 299, 0
+13414, bRIOprop229, arcadia, 299, 0
+13415, bRIOprop228, arcadia, 299, 0
+13416, bRIOprop243, arcadia, 299, 0
+13417, bRIOprop242, arcadia, 299, 0
+13418, bRIOprop241, arcadia, 299, 0
+13419, bRIOprop240, arcadia, 299, 0
+13420, bRIOprop239, arcadia, 299, 0
+13421, bRIOprop238, arcadia, 299, 0
+13422, bRIOprop237, arcadia, 299, 0
+13423, bRIOprop236, arcadia, 299, 0
+13424, bRIOprop227, arcadia, 299, 0
+13425, bRIOprop230, arcadia, 299, 0
+13426, bRIOprop226, arcadia, 299, 0
+13427, bRIOprop235, arcadia, 299, 0
+13428, bRIOprop225, arcadia, 299, 0
+13429, bRIOprop216, arcadia, 299, 0
+13430, bRIOprop220, arcadia, 299, 0
+13431, bRIOprop219, arcadia, 299, 0
+13432, bRIOprop218, arcadia, 299, 0
+13433, bRIOprop217, arcadia, 299, 0
+13434, bRIOprop215, arcadia, 299, 0
+13435, bRIOprop214, arcadia, 299, 0
+13436, bRIOprop213, arcadia, 299, 0
+13437, bRIOprop222, arcadia, 299, 0
+13438, bRIOprop221, arcadia, 299, 0
+13439, bRIOprop210, arcadia, 299, 0
+13440, bRIOprop211, arcadia, 299, 0
+13441, bRIOprop087, arcadia, 299, 0
+13442, bRIOprop209, arcadia, 299, 0
+13443, bRIOprop212, arcadia, 299, 0
+13444, bRIOprop244, arcadia, 299, 0
+13445, bRIOprop140, arcadia, 299, 0
+13446, bRIOprop148, arcadia, 299, 0
+13447, bRIOprop161, arcadia, 299, 0
+13448, bRIOprop162, arcadia, 299, 0
+13449, bRIOprop026, arcadia, 299, 0
+13450, bRIOprop046, arcadia, 299, 0
+13451, bRIOprop103, arcadia, 299, 0
+13452, bRIOprop104, arcadia, 299, 0
+13453, bRIOprop044, arcadia, 299, 0
+13454, bRIOprop245, arcadia, 299, 0
+13455, bRIOprop246, arcadia, 299, 0
+13456, bRIOprop247, arcadia, 299, 0
+13457, bRIOprop248, arcadia, 299, 0
+13458, bRIOprop249, arcadia, 299, 0
+13459, bRIOprop250, arcadia, 299, 0
+13460, bRIOprop251, arcadia, 299, 0
+13461, bRIOprop069, arcadia, 299, 0
+13462, bRIOprop136, arcadia, 299, 0
+
+
+#BusStop
+
+13979, Bustop_norm, arcadia, 299, 0
+13980, Bustop_poor, arcadia, 299, 0
+
+
+#Trees
+
+
+14015, TropTreeS1, arcadia, 299, 2113540
+14016, PalmTall02, arcadia, 299, 2113540
+14017, 1planBGtr03, arcadia, 299, 2113540
+14018, OakTreeBA, arcadia, 299, 2113540
+14019, 2planBGtr01, arcadia, 299, 2113540
+14020, 2planBGtr02, arcadia, 299, 2113540
+14021, 1planBGtr02, arcadia, 299, 2113540
+14022, 2planBGtr03, arcadia, 299, 2113540
+14023, 1planBGtr06, arcadia, 299, 2113540
+14024, 2planBGtr04, arcadia, 299, 2113540
+14025, 1planBGtr04, arcadia, 299, 2113540
+14026, OakTree01B, arcadia, 299, 2113540
+14027, PalmMstr04, arcadia, 299, 2113540
+14028, PalmMstr05, arcadia, 299, 2113540
+14029, PalmMcur02, arcadia, 299, 2113540
+14030, smallPalm03, arcadia, 299, 2113540
+14031, smallPalm04, arcadia, 299, 2113540
+14032, smallPalm01, arcadia, 299, 2113540
+14033, smallPalm02, arcadia, 299, 2113540
+14034, OakTree01S, arcadia, 299, 2113540
+3348, 2planBGtr05, arcadia, 299, 2113540
+14036, 2planBGtr06, arcadia, 299, 2113540
+14037, 1planBGtr05, arcadia, 299, 2113540
+14038, BigTreeS, arcadia, 299, 2113540
+14039, TropTreeB1, arcadia, 299, 2113540
+14040, TropTreeM2, arcadia, 299, 2113540
+14041, TropTreeM1, arcadia, 299, 2113540
+14042, PalmMcur01, arcadia, 299, 2113540
+14043, PalmMstr03, arcadia, 299, 2113540
+14044, 1planBGtr01, arcadia, 299, 2113540
+14045, PalmMstr02, arcadia, 299, 2113540
+14046, PalmMstr01, arcadia, 299, 2113540
+14047, PalmTall01, arcadia, 299, 2113540
+14048, PalmTall03, arcadia, 299, 2113540
+14049, BgBush03, arcadia, 299, 2113540
+14050, BgBush04, arcadia, 299, 2113540
+14051, smallTrop01, arcadia, 299, 2113540
+14052, smallTrop02, arcadia, 299, 2113540
+14053, BgBush01, arcadia, 299, 2113540
+14054, BgBush02, arcadia, 299, 2113540
+14055, smallPalm05, arcadia, 299, 2113540
+14056, OakTree01XS, arcadia, 299, 2113540
+14057, OakTree01M, arcadia, 299, 2113540
+
+#Containers
+
+3349, cr_W_03S, army, 299, 0
+3350, cr_W_03H, army, 299, 0
+
+14058, CR_cont01, arcadia, 299, 0
+14059, CR_cont01_LD, arcadia, 299, 0
+14060, CR_cont01_PR, arcadia, 299, 0
+14061, CR_cont01_RD, arcadia, 299, 0
+14062, CR_cont02, arcadia, 299, 0
+14063, CR_cont02_LD, arcadia, 299, 0
+14064, CR_cont02_PR, arcadia, 299, 0
+14065, CR_cont02_RD, arcadia, 299, 0
+14066, CR_cont03, arcadia, 299, 0
+14067, CR_cont03_LD, arcadia, 299, 0
+14068, CR_cont03_RD, arcadia, 299, 0
+
+#Helipads
+
+14729, prHeliPad_001, arcadia, 299, 0
+14730, prHeliPad_002, arcadia, 299, 0
+14731, prHeliPad_003, arcadia, 299, 0
+14732, prHeliPad_004, arcadia, 299, 0
+
+
+
+#Map
+
+# Скутеры
+
+14010, bRIO_aluguel, arcadia, 150, 2097156
+
+# Ферма
+
+3351, cr_A_01H, army, 299, 0
+3352, cr_A_02H, army, 299, 0
+3353, cr_A_03H, army, 299, 0
+3354, cr_P_03H, army, 299, 0
+3355, cr_P_02H, army, 299, 0
+3356, cr_P_01H, army, 299, 0
+3357, cr_P_03S, army, 299, 0
+3358, cr_P_02S, army, 299, 0
+3359, cr_P_01S, army, 299, 0
+3360, cr_W_01H, army, 299, 0
+3361, cr_W_02H, army, 299, 0
+# 19120, cr_W_03H, army, 299, 0   # Black City: repetido
+# 19121, cr_W_03S, army, 299, 0   # Black City: repetido
+3362, cr_W_02S, army, 299, 0
+3363, cr_W_01S, army, 299, 0
+3364, cr_A_01S, army, 299, 0
+3365, cr_A_02S, army, 299, 0
+3366, cr_A_03S, army, 299, 0
+# 1699, prt_sand2, army, 299, 0   # Black City: � o do SA-MP (ID 18713)
+
+#Ворота
+
+14011, elite_gates, arcadia, 299, 0
+14012, Army_gate, arcadia, 299, 0
+14014, PortGuaranaDoor, arcadia, 299, 0
+
+#Мусорки
+
+14013, Garbage_R, arcadia, 299, 0
+
+#LightPoles
+
+13981, Pole_PrRnd, arcadia, 299, 0
+13982, Pole_Dud01, arcadia, 299, 0
+13983, Pole_PrkS02, arcadia, 299, 0
+13984, Pole_Short, arcadia, 299, 0
+13985, Pole_Quad01, arcadia, 299, 0
+13986, Pole_Middle, arcadia, 299, 0
+13987, Pole_Pr04w, arcadia, 299, 0
+13988, Pole_Pr01, arcadia, 299, 0
+13989, Pole_Proj, arcadia, 299, 0
+13990, Pole_LB01, arcadia, 299, 0
+13991, Pole_Cent01, arcadia, 299, 0
+13992, Pole_Prk01, arcadia, 299, 0
+13993, Pole_Arm, arcadia, 299, 0
+13994, Pole_SQ01, arcadia, 299, 0
+13995, Pole_Long, arcadia, 299, 0
+13996, Blbrd_r1, arcadia, 299, 0
+13997, Blbrd_r2, arcadia, 299, 0
+13998, Blbrd_r3, arcadia, 299, 0
+13999, Blbrd_c1, arcadia, 299, 0
+14000, Blbrd_c2, arcadia, 299, 0
+14001, Blbrd_c3, arcadia, 299, 0
+14002, Blbrd_c4, arcadia, 299, 0
+14003, Blbrd_c5, arcadia, 299, 0
+
+
+
+end
+
+tobj
+15065, WindowLight_129, arcadia, 299, 8, 20, 6
+15066, WindowLight_050, arcadia, 299, 8, 20, 6
+15067, WindowLight_049, arcadia, 299, 8, 20, 6
+15068, WindowLight_013, arcadia, 299, 8, 20, 6
+15069, WindowLight_128, arcadia, 299, 8, 20, 6
+15070, WindowLight_127, arcadia, 299, 8, 20, 6
+15071, WindowLight_126, arcadia, 299, 8, 20, 6
+15072, WindowLight_125, arcadia, 299, 8, 20, 6
+15073, WindowLight_124, arcadia, 299, 8, 20, 6
+15074, WindowLight_123, arcadia, 299, 8, 20, 6
+15075, WindowLight_122, arcadia, 299, 8, 20, 6
+15076, WindowLight_121, arcadia, 299, 8, 20, 6
+15077, WindowLight_120, arcadia, 299, 8, 20, 6
+15078, WindowLight_119, arcadia, 299, 8, 20, 6
+15079, WindowLight_118, arcadia, 299, 8, 20, 6
+15080, WindowLight_048, arcadia, 299, 8, 20, 6
+15081, WindowLight_117, arcadia, 299, 8, 20, 6
+15082, WindowLight_116, arcadia, 299, 8, 20, 6
+15083, WindowLight_115, arcadia, 299, 8, 20, 6
+15084, WindowLight_114, arcadia, 299, 8, 20, 6
+15085, WindowLight_113, arcadia, 299, 8, 20, 6
+15086, WindowLight_112, arcadia, 299, 8, 20, 6
+15087, WindowLight_111, arcadia, 299, 8, 20, 6
+15088, WindowLight_110, arcadia, 299, 8, 20, 6
+15089, WindowLight_109, arcadia, 299, 8, 20, 6
+15090, WindowLight_108, arcadia, 299, 8, 20, 6
+15091, WindowLight_107, arcadia, 299, 8, 20, 6
+15092, WindowLight_106, arcadia, 299, 8, 20, 6
+15093, WindowLight_105, arcadia, 299, 8, 20, 6
+15094, WindowLight_104, arcadia, 299, 8, 20, 6
+15095, WindowLight_103, arcadia, 299, 8, 20, 6
+15096, WindowLight_102, arcadia, 299, 8, 20, 6
+15097, WindowLight_101, arcadia, 299, 8, 20, 6
+15098, WindowLight_100, arcadia, 299, 8, 20, 6
+15099, WindowLight_099, arcadia, 299, 8, 20, 6
+15100, WindowLight_098, arcadia, 299, 8, 20, 6
+15101, WindowLight_097, arcadia, 299, 8, 20, 6
+15102, WindowLight_096, arcadia, 299, 8, 20, 6
+15103, WindowLight_095, arcadia, 299, 8, 20, 6
+15104, WindowLight_094, arcadia, 299, 8, 20, 6
+15105, WindowLight_093, arcadia, 299, 8, 20, 6
+15106, WindowLight_092, arcadia, 299, 8, 20, 6
+15107, WindowLight_091, arcadia, 299, 8, 20, 6
+15108, WindowLight_090, arcadia, 299, 8, 20, 6
+15109, WindowLight_089, arcadia, 299, 8, 20, 6
+15110, WindowLight_088, arcadia, 299, 8, 20, 6
+15111, WindowLight_047, arcadia, 299, 8, 20, 6
+15112, WindowLight_046, arcadia, 299, 8, 20, 6
+15113, WindowLight_087, arcadia, 299, 8, 20, 6
+15114, WindowLight_086, arcadia, 299, 8, 20, 6
+15115, WindowLight_085, arcadia, 299, 8, 20, 6
+15116, WindowLight_045, arcadia, 299, 8, 20, 6
+15117, WindowLight_084, arcadia, 299, 8, 20, 6
+15118, WindowLight_083, arcadia, 299, 8, 20, 6
+15119, WindowLight_082, arcadia, 299, 8, 20, 6
+15120, WindowLight_081, arcadia, 299, 8, 20, 6
+15121, WindowLight_080, arcadia, 299, 8, 20, 6
+15122, WindowLight_079, arcadia, 299, 8, 20, 6
+15123, WindowLight_078, arcadia, 299, 8, 20, 6
+15124, WindowLight_077, arcadia, 299, 8, 20, 6
+15125, WindowLight_076, arcadia, 299, 8, 20, 6
+15126, WindowLight_075, arcadia, 299, 8, 20, 6
+15127, WindowLight_044, arcadia, 299, 8, 20, 6
+15128, WindowLight_074, arcadia, 299, 8, 20, 6
+15129, WindowLight_130, arcadia, 299, 8, 20, 6
+15130, WindowLight_073, arcadia, 299, 8, 20, 6
+15131, WindowLight_072, arcadia, 299, 8, 20, 6
+15132, WindowLight_071, arcadia, 299, 8, 20, 6
+15133, WindowLight_070, arcadia, 299, 8, 20, 6
+15134, WindowLight_069, arcadia, 299, 8, 20, 6
+15135, WindowLight_043, arcadia, 299, 8, 20, 6
+15136, WindowLight_042, arcadia, 299, 8, 20, 6
+15137, WindowLight_068, arcadia, 299, 8, 20, 6
+15138, WindowLight_067, arcadia, 299, 8, 20, 6
+15139, WindowLight_066, arcadia, 299, 8, 20, 6
+15140, WindowLight_065, arcadia, 299, 8, 20, 6
+15141, WindowLight_064, arcadia, 299, 8, 20, 6
+15142, WindowLight_063, arcadia, 299, 8, 20, 6
+15143, WindowLight_062, arcadia, 299, 8, 20, 6
+15144, WindowLight_061, arcadia, 299, 8, 20, 6
+15145, WindowLight_041, arcadia, 299, 8, 20, 6
+15146, WindowLight_060, arcadia, 299, 8, 20, 6
+15147, WindowLight_059, arcadia, 299, 8, 20, 6
+15148, WindowLight_058, arcadia, 299, 8, 20, 6
+15149, WindowLight_057, arcadia, 299, 8, 20, 6
+15150, WindowLight_055, arcadia, 299, 8, 20, 6
+15151, WindowLight_054, arcadia, 299, 8, 20, 6
+15152, WindowLight_053, arcadia, 299, 8, 20, 6
+15153, WindowLight_040, arcadia, 299, 8, 20, 6
+15154, WindowLight_039, arcadia, 299, 8, 20, 6
+15155, WindowLight_052, arcadia, 299, 8, 20, 6
+15156, WindowLight_035, arcadia, 299, 8, 20, 6
+15157, WindowLight_034, arcadia, 299, 8, 20, 6
+15158, WindowLight_033, arcadia, 299, 8, 20, 6
+15159, WindowLight_032, arcadia, 299, 8, 20, 6
+15160, WindowLight_031, arcadia, 299, 8, 20, 6
+15161, WindowLight_030, arcadia, 299, 8, 20, 6
+15162, WindowLight_029, arcadia, 299, 8, 20, 6
+15163, WindowLight_028, arcadia, 299, 8, 20, 6
+15164, WindowLight_027, arcadia, 299, 8, 20, 6
+15165, WindowLight_026, arcadia, 299, 8, 20, 6
+15166, WindowLight_025, arcadia, 299, 8, 20, 6
+15167, WindowLight_024, arcadia, 299, 8, 20, 6
+15168, WindowLight_023, arcadia, 299, 8, 20, 6
+15169, WindowLight_022, arcadia, 299, 8, 20, 6
+15170, WindowLight_021, arcadia, 299, 8, 20, 6
+15171, WindowLight_020, arcadia, 299, 8, 20, 6
+15172, WindowLight_019, arcadia, 299, 8, 20, 6
+15173, WindowLight_018, arcadia, 299, 8, 20, 6
+15174, WindowLight_037, arcadia, 299, 8, 20, 6
+15175, WindowLight_036, arcadia, 299, 8, 20, 6
+15176, WindowLight_038, arcadia, 299, 8, 20, 6
+15177, WindowLight_017, arcadia, 299, 8, 20, 6
+15178, WindowLight_016, arcadia, 299, 8, 20, 6
+15179, WindowLight_015, arcadia, 299, 8, 20, 6
+15180, WindowLight_014, arcadia, 299, 8, 20, 6
+15181, WindowLight_133, arcadia, 299, 8, 20, 6
+15182, WindowLight_134, arcadia, 299, 8, 20, 6
+15183, WindowLight_135, arcadia, 299, 8, 20, 6
+15184, WindowLight_136, arcadia, 299, 8, 20, 6
+15185, WindowLight_137, arcadia, 299, 8, 20, 6
+15186, WindowLight_139, arcadia, 299, 8, 20, 6
+15187, WindowLight_131, arcadia, 299, 8, 20, 6
+15188, WindowLight_132, arcadia, 299, 8, 20, 6
+15189, WindowLight_012, arcadia, 299, 8, 20, 6
+15190, WindowLight_008, arcadia, 299, 8, 20, 6
+15191, WindowLight_009, arcadia, 299, 8, 20, 6
+15192, WindowLight_010, arcadia, 299, 8, 20, 6
+15193, WindowLight_011, arcadia, 299, 8, 20, 6
+15194, WindowLight_001, arcadia, 299, 8, 20, 6
+15195, WindowLight_005, arcadia, 299, 8, 20, 6
+15196, WindowLight_002, arcadia, 299, 8, 20, 6
+15197, WindowLight_004, arcadia, 299, 8, 20, 6
+15198, WindowLight_003, arcadia, 299, 8, 20, 6
+15199, WindowLight_006, arcadia, 299, 8, 20, 6
+15200, WindowLight_007, arcadia, 299, 8, 20, 6
+15201, WindowLight_140, arcadia, 299, 8, 20, 6
+15202, WindowLight_056, arcadia, 299, 8, 20, 6
+15203, WindowLight_051, arcadia, 299, 8, 20, 6
+15204, WindowLight_138, arcadia, 299, 8, 20, 6
+15205, WindowLight_141, arcadia, 299, 8, 20, 6
+15206, WindowLight_142, arcadia, 299, 8, 20, 6
+15207, WindowLight_143, arcadia, 299, 8, 20, 6
+15208, WindowLight_144, arcadia, 299, 8, 20, 6
+
+end

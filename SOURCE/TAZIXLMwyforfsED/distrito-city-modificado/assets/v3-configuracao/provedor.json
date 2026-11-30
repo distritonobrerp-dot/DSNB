@@ -1,0 +1,15 @@
+{
+  "formato": 3,
+  "versao": "2.27",
+  "criptografia": "AES-256",
+  "arquivos": [
+    {
+      "nome": "angra-classico-v2.27.3-distrito-city.zip",
+      "tamanho": 878309825,
+      "sha256": "06ec87e3786ac8cbfd64443c98f92e47c0807dc9962489bff1d0e22f23cd3d9a",
+      "tamanho_extraido": 2036345061,
+      "zip": true,
+      "url": "https://github.com/afroditevtin-maker/distrito-city-oficial/releases/download/v2.27.3-distrito-city/angra-classico-v2.27.3-distrito-city.zip"
+    }
+  ]
+}

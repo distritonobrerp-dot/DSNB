@@ -1,0 +1,6 @@
+# Angra Classico - portoes externos controlados pela GM
+objs
+19901, ac_gate_army, generic, 180, 0
+19902, ac_gate_police, generic, 180, 0
+19596, ac_gate_prison, generic, 180, 0
+end

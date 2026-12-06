@@ -1,0 +1,15 @@
+{
+  "formato": 3,
+  "versao": "2.27",
+  "criptografia": "AES-256",
+  "arquivos": [
+    {
+      "nome": "angra-classico.zip",
+      "tamanho": 884819023,
+      "sha256": "12effbacf84065095309ad95b632c1e26af5343f35ec35b7d61b0e61182a815e",
+      "tamanho_extraido": 2040672149,
+      "zip": true,
+      "url": "https://github.com/distritonobrerp-dot/distrito-city-oficial/releases/download/v2.27.4-distrito-city/angra-classico.zip"
+    }
+  ]
+}

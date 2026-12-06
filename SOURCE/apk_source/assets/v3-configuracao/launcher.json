@@ -1,0 +1,17 @@
+{
+  "formato": 1,
+  "jogo": "DISTRITO Nobre Roleplay",
+  "apk": {
+    "version_code": 228,
+    "version_name": "3.34",
+    "url": "https://github.com/distritonobrerp-dot/distrito-city-oficial/releases/download/v2.27.4-distrito-city/DistritoNobre_RP_v2.27.4_51.83.49.125_23693.apk",
+    "tamanho": 1,
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "seguranca_app": {
+    "url": "https://angra-app-security.euh-vibaltar.workers.dev",
+    "chave_id": "angra-app-v1"
+  },
+  "desativado": false,
+  "mensagem_desativado": "O aplicativo está desativado no momento. Consulte o Discord do DISTRITO para mais informações."
+}

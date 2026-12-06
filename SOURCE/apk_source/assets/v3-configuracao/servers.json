@@ -1,0 +1,19 @@
+{
+  "formato": 1,
+  "paises": [
+    {
+      "codigo": "BR",
+      "nome": "Brasil",
+      "servidores": [
+        {
+          "id": "2",
+          "nome": "Distrito Nobre RP",
+          "host": "191.96.78.19",
+          "porta": 16349,
+          "online": true,
+          "mensagem": "O servidor encontra-se indisponível no momento. Consulte o Discord para informações sobre a manutenção."
+        }
+      ]
+    }
+  ]
+}

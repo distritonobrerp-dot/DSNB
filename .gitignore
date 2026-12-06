@@ -1,9 +1,19 @@
 # Godot 4+ cache
 .godot/
 
-# Apktool temporary build cache & compiled APK binary (>80MB)
-SOURCE/TAZIXLMwyforfsED/distrito-city-modificado/build/
-SOURCE/wSSoKcJNhFYTVokT.apk
+# Apktool temporary build cache & compiled APK binaries (>80MB)
+SOURCE/apk_source/build/
+SOURCE/apk/*.apk
+SOURCE/*.apk
 
-# Linux server crash core dump (24MB)
-SOURCE/work_gm/core
+# Extracted GTA SA / Angra DATA & local chat exports
+RELEASE_AND_CONTEXT/
+
+# Linux server crash core dumps & runtime logs
+SOURCE/gm/core
+SOURCE/gm/crashinfo.txt
+SOURCE/gm/server_log.txt
+
+# Segredos do servidor e contas de jogadores (não versionar)
+SOURCE/gm/server.cfg
+SOURCE/gm/scriptfiles/Contas/

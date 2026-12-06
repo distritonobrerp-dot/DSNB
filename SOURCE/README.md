@@ -8,6 +8,6 @@ Estrutura padronizada conforme [SYNC_WORKFLOW_APK_GM.md](../docs/SYNC_WORKFLOW_A
 
 ## Repositório oficial
 
-- `https://github.com/distritonobrerp-dot/DSNB` — privado, branch `main`.
+- `https://github.com/distritonobrerp-dot/DSNB` — público, branch `main`.
 - Commit inicial da migração: `01a5615` (06/12/2026), 12.076 arquivos.
 - Ficam fora do Git: `RELEASE_AND_CONTEXT/` (ZIPs/APKs de build), `.godot/`, APKs, `server.cfg`, `scriptfiles/Contas/`, logs e core dumps.

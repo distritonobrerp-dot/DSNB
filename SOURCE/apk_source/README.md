@@ -12,7 +12,7 @@ Este repositório contém uma source Android recuperada por Apktool e a reprodu�
 - **SHA-256:** `12effbacf84065095309ad95b632c1e26af5343f35ec35b7d61b0e61182a815e`
 - **Entradas:** 2.099
 - **Teste CRC:** passou.
-- **Asset publicado:** `angra-classico.zip` na release [`v2.27.4-distrito-city`](https://github.com/distritonobrerp-dot/distrito-city-oficial/releases/tag/v2.27.4-distrito-city), substituído em 06/12/2026; o digest informado pelo GitHub é `sha256:12effbac…` e o download responde `200` com `Content-Length: 884819023`.
+- **Asset publicado:** `angra-classico.zip` na release [`v2.27.4-distrito-city`](https://github.com/distritonobrerp-dot/distrito-nobre-oficial/releases/tag/v2.27.4-distrito-city), substituído em 06/12/2026; o digest informado pelo GitHub é `sha256:12effbac…` e o download responde `200` com `Content-Length: 884819023`. O repositório foi renomeado de `distrito-city-oficial`; a URL antiga usada pelo APK redireciona (301).
 
 O APK aponta para esse asset. Se houver `provedor.json` remoto, ele também precisa apontar para o novo hash; as cópias bundled no APK já estão atualizadas.
 

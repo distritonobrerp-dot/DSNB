@@ -78,12 +78,12 @@ O APK de entrega foi **patchado diretamente** a partir do `DistritoNobre_v228_19
 - **Tamanho extraído:** `2.040.672.149` bytes
 - **SHA-256:** `12effbacf84065095309ad95b632c1e26af5343f35ec35b7d61b0e61182a815e`
 - **Teste CRC:** passou.
-- **Asset oficial:** `angra-classico.zip` na release `v2.27.4-distrito-city` do repositório `distritonobrerp-dot/distrito-city-oficial`, que é a URL usada pelo APK.
+- **Asset oficial:** `angra-classico.zip` na release `v2.27.4-distrito-city` do repositório `distritonobrerp-dot/distrito-nobre-oficial` (renomeado de `distrito-city-oficial`); a URL antiga usada pelo APK redireciona (301) para a nova.
 - **Upload:** **concluído em 06/12/2026** com a conta `distritonobrerp-dot` (ADMIN). O GitHub informa o digest `sha256:12effbacf84065095309ad95b632c1e26af5343f35ec35b7d61b0e61182a815e` e o download responde `200` com `Content-Length: 884819023`.
 - **Cópia local usada no upload:** `angra-classico.zip` (hardlink para o ZIP versionado, mesmo SHA-256).
 - **Comando utilizado:**
   ```bash
-  gh release upload v2.27.4-distrito-city angra-classico.zip --clobber --repo distritonobrerp-dot/distrito-city-oficial
+  gh release upload v2.27.4-distrito-city angra-classico.zip --clobber --repo distritonobrerp-dot/distrito-nobre-oficial
   ```
 
 > **Configuração remota:** auditoria de 06/12/2026 confirmou que o repositório oficial não publica `v3-configuracao/provedor.json`, `launcher.json` nem `data-manifest-v2.json` no branch `main` (todos retornam **HTTP 404**), e o domínio legado `rp.goldcityrolrplay.space` não resolve. O app cai no fallback bundled, que já aponta para `12effbac…`. Se alguém publicar esses arquivos no futuro, eles precisarão do mesmo hash.

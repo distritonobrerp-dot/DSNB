@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bq1akrr8li50w"
-path="res://.godot/imported/angra_menu_admin.png-81344fa5e999b293e206dcc35bf30c4a.ctex"
+uid="uid://cfcybsp2oqo37"
+path="res://.godot/imported/distrito_menu_admin_clean.png-5ce7c77b7d49433b9cad5aac91d0a7a0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://SOURCE/apk_source/res/drawable/angra_menu_admin.png"
-dest_files=["res://.godot/imported/angra_menu_admin.png-81344fa5e999b293e206dcc35bf30c4a.ctex"]
+source_file="res://SOURCE/apk_source/res/drawable-hdpi/distrito_menu_admin_clean.png"
+dest_files=["res://.godot/imported/distrito_menu_admin_clean.png-5ce7c77b7d49433b9cad5aac91d0a7a0.ctex"]
 
 [params]
 

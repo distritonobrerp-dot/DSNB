@@ -2435,7 +2435,7 @@
     <public type="drawable" name="angra_icon_foreground" id="0x7f080081" />
     <public type="drawable" name="angra_icon_legacy" id="0x7f080082" />
     <public type="drawable" name="angra_intro_empty" id="0x7f080084" />
-    <public type="drawable" name="angra_menu_admin" id="0x7f080085" />
+    <public type="drawable" name="distrito_menu_admin" id="0x7f080085" />
     <public type="drawable" name="angra_notice_alert" id="0x7f080087" />
     <public type="drawable" name="angra_notice_alert_mark" id="0x7f080088" />
     <public type="drawable" name="angra_notice_check" id="0x7f080089" />
@@ -2444,7 +2444,7 @@
     <public type="drawable" name="angra_notice_success_mark" id="0x7f08008c" />
     <public type="drawable" name="angra_notice_warning" id="0x7f08008d" />
     <public type="drawable" name="angra_pause_action" id="0x7f08008e" />
-    <public type="drawable" name="angra_pause_map" id="0x7f08008f" />
+    <public type="drawable" name="distrito_pause_map" id="0x7f08008f" />
     <public type="drawable" name="angra_radio_active" id="0x7f080090" />
     <public type="drawable" name="angra_radio_icon" id="0x7f080091" />
     <public type="drawable" name="angra_radio_idle" id="0x7f080092" />
@@ -2848,7 +2848,7 @@
     <public type="drawable" name="youtube_logo" id="0x7f080281" />
     <public type="drawable" name="abc_control_background_material" id="0x7f080036" />
     <public type="drawable" name="helper_ic_dialog_select__0" id="0x7f0800eb" />
-    <public type="drawable" name="angra_menu_admin_clean" id="0x7f080086" />
+    <public type="drawable" name="distrito_menu_admin_clean" id="0x7f080086" />
     <public type="drawable" name="attach_yellow_icon_bg" id="0x7f0800a3" />
     <public type="drawable" name="camera_butt" id="0x7f0800b5" />
     <public type="drawable" name="hud_menu" id="0x7f080111" />
@@ -2978,9 +2978,9 @@
     <public type="drawable" name="xic_servers_on__3" id="0x7f080020" />
     <public type="drawable" name="xic_settings_on__0" id="0x7f080021" />
     <public type="drawable" name="xic_shop_on__0" id="0x7f080022" />
-    <public type="drawable" name="angra_city_original_intro" id="0x7f08007f" />
-    <public type="drawable" name="angra_icon_logo" id="0x7f080083" />
-    <public type="drawable" name="angra_server_city" id="0x7f080094" />
+    <public type="drawable" name="distrito_city_original_intro" id="0x7f08007f" />
+    <public type="drawable" name="distrito_icon_logo" id="0x7f080083" />
+    <public type="drawable" name="distrito_server_city" id="0x7f080094" />
     <public type="drawable" name="ic_classic_rio_cup" id="0x7f080126" />
     <public type="drawable" name="launcher_secondary_bg" id="0x7f0801a8" />
     <public type="drawable" name="lr_account_bg" id="0x7f0801ad" />

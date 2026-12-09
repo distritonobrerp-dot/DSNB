@@ -26,7 +26,7 @@
 
 .field public static final angra_badge_dot:I = 0x7f08007e
 
-.field public static final angra_city_original_intro:I = 0x7f08007f
+.field public static final distrito_city_original_intro:I = 0x7f08007f
 
 .field public static final angra_icon_background:I = 0x7f080080
 
@@ -34,13 +34,13 @@
 
 .field public static final angra_icon_legacy:I = 0x7f080082
 
-.field public static final angra_icon_logo:I = 0x7f080083
+.field public static final distrito_icon_logo:I = 0x7f080083
 
 .field public static final angra_intro_empty:I = 0x7f080084
 
-.field public static final angra_menu_admin:I = 0x7f080085
+.field public static final distrito_menu_admin:I = 0x7f080085
 
-.field public static final angra_menu_admin_clean:I = 0x7f080086
+.field public static final distrito_menu_admin_clean:I = 0x7f080086
 
 .field public static final angra_notice_alert:I = 0x7f080087
 
@@ -58,7 +58,7 @@
 
 .field public static final angra_pause_action:I = 0x7f08008e
 
-.field public static final angra_pause_map:I = 0x7f08008f
+.field public static final distrito_pause_map:I = 0x7f08008f
 
 .field public static final angra_radio_active:I = 0x7f080090
 
@@ -68,7 +68,7 @@
 
 .field public static final angra_safe_shield:I = 0x7f080093
 
-.field public static final angra_server_city:I = 0x7f080094
+.field public static final distrito_server_city:I = 0x7f080094
 
 .field public static final angra_sky_speedometer:I = 0x7f080095
 
